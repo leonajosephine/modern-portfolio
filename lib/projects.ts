@@ -1376,6 +1376,129 @@ export const projects: Project[] = [
     size: "normal",
   },
 
+  {
+    slug: "nelia-skincare",
+    title: "Nelia Skincare",
+    short:
+      "A nature-inspired skincare shop concept with amber packaging, expressive serif typography and an editorial colour study.",
+    cover: "/images/nelia-skincare/cover.webp",
+    hero: {
+      type: "image",
+      src: "/images/nelia-skincare/home.png",
+      alt: "Nelia homepage with its amber Dew Serum and the headline A softer kind of nature",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Amber packaging, shoreline photography and a scroll-led study of four fruit colours",
+          "Responsive product collection with product details, a shopping bag and demo checkout",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/nelia-skincare/collection.png",
+            alt: "Nelia’s skincare collection and amber product packaging",
+            span: "full",
+            aspectRatio: "1280 / 900",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/nelia-skincare/colour-study.png",
+            alt: "Nelia’s horizontal colour study with the Cherry panel selected",
+            span: "full",
+            aspectRatio: "1280 / 900",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  {
+    slug: "sova-skincare",
+    title: "Sova Skincare",
+    short:
+      "An alpine skincare and makeup shop concept pairing winter campaign photography with a build-your-own set of everyday essentials.",
+    cover: "/images/sova-skincare/cover.webp",
+    hero: {
+      type: "image",
+      src: "/images/sova-skincare/home.png",
+      alt: "Sova homepage with frosted ski goggles and the headline Cold air. Soft skin.",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Alpine campaign imagery and a filterable skincare and makeup collection",
+          "The Pocket Edit: choose three products, see the total and add the set to a demo shopping bag",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/sova-skincare/winter-editorial.png",
+            alt: "Sova’s alpine editorial featuring a lip glaze ritual",
+            span: "full",
+            aspectRatio: "1280 / 900",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/sova-skincare/pocket-edit.png",
+            alt: "The Pocket Edit builder with three Sova products selected",
+            span: "full",
+            aspectRatio: "1280 / 900",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+
   // ---------------------------------------------------------------------------
   // TEMPORARILY HIDDEN PROJECTS
   // Keep these objects inside the file so they can be reactivated later.
