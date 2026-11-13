@@ -845,6 +845,7 @@ export const projects: Project[] = [
     ],
     size: "big",
   },
+  /*
   {
     slug: "lunara",
     title: "Lunara",
@@ -967,6 +968,7 @@ export const projects: Project[] = [
     ],
     size: "tall",
   },
+  */
   {
     slug: "netflix-rebuild",
     title: "Netflix Rebuild",
