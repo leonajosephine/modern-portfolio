@@ -1,15 +1,19 @@
 "use client";
 
-import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowDownRight } from "lucide-react";
 
-const letters = ["L", "E", "O", "N", "A"];
+const letters = ["L", "E", "O", "N", "A"] as const;
+const letterType = "font-display text-[clamp(6.5rem,28vw,31rem)] font-bold leading-[0.68] tracking-[-0.1em] sm:text-[clamp(10rem,29vw,31rem)]";
+const flatHover = {
+  L: "md:group-hover:text-background",
+  E: "md:group-hover:text-transparent md:group-hover:[-webkit-text-stroke:2px_var(--text-primary)]",
+  O: "md:group-hover:bg-[linear-gradient(135deg,#ff3d00_0%,#ff006e_30%,#8338ec_65%,#00b4d8_100%)] md:group-hover:bg-clip-text md:group-hover:text-transparent",
+  N: "md:group-hover:font-serif md:group-hover:italic",
+  A: "motion-safe:md:group-hover:-translate-x-[5px] motion-safe:md:group-hover:translate-y-[3px]",
+} as const;
 
 export default function LightHero() {
-  const [activeLetter, setActiveLetter] =
-    useState<number | null>(null);
-
   return (
     <section
       id="top"
@@ -242,9 +246,8 @@ export default function LightHero() {
           delay: 0.22,
           ease: [0.22, 1, 0.36, 1],
         }}
-        onMouseLeave={() =>
-          setActiveLetter(null)
-        }
+        role="img"
+        aria-label="Leona"
         className="
           relative z-10
 
@@ -261,319 +264,27 @@ export default function LightHero() {
           sm:px-2
         "
       >
-        {letters.map(
-          (letter, index) => {
-            const isActive =
-              activeLetter === index;
+        {letters.map((letter) => (
+          <div
+            key={letter}
+            aria-hidden="true"
+            className={letterType + " group relative flex h-full w-1/5 min-w-0 items-end justify-center"}
+          >
+            {letter === "L" && (
+              <div className="absolute inset-0 hidden origin-bottom scale-y-0 bg-foreground motion-safe:transition-transform motion-safe:duration-300 md:block md:group-hover:scale-y-100" />
+            )}
+            {letter === "A" && (
+              <span className="absolute bottom-0 hidden translate-x-3 -translate-y-3 text-foreground opacity-0 motion-safe:transition-opacity md:block md:group-hover:opacity-[0.18]">
+                A
+              </span>
+            )}
+            <span className={`relative text-foreground motion-safe:transition motion-safe:duration-200 ${flatHover[letter]}`}>
+              {letter}
+            </span>
 
-            return (
-              <div
-                key={`${letter}-${index}`}
-                onMouseEnter={() =>
-                  setActiveLetter(index)
-                }
-                className="
-                  relative
-                  flex h-full
-                  w-1/5
-                  min-w-0
-                  items-end
-                  justify-center
 
-                  overflow-visible
-                "
-              >
-                {/* ====================================================== */}
-                {/* L — Inverted                                           */}
-                {/* ====================================================== */}
-
-                {index === 0 && (
-                  <div
-                    className="
-                      relative
-                      flex h-full w-full
-                      items-end
-                      justify-center
-                      overflow-hidden
-                    "
-                  >
-                    <motion.div
-                      aria-hidden
-                      initial={false}
-                      animate={{
-                        scaleY:
-                          isActive
-                            ? 1
-                            : 0,
-                        opacity:
-                          isActive
-                            ? 1
-                            : 0,
-                      }}
-                      transition={{
-                        duration: 0.32,
-                        ease: [
-                          0.22,
-                          1,
-                          0.36,
-                          1,
-                        ],
-                      }}
-                      className="
-                        absolute inset-0
-                        hidden
-                        origin-bottom
-                        bg-foreground
-
-                        md:block
-                      "
-                    />
-
-                    <motion.span
-                      animate={{
-                        color:
-                          isActive
-                            ? "var(--bg-primary)"
-                            : "var(--text-primary)",
-                      }}
-                      transition={{
-                        duration: 0.22,
-                      }}
-                      className="
-                        relative z-10
-                        block
-                        origin-bottom
-
-                        font-display
-                        text-[clamp(6.5rem,28vw,31rem)]
-                        font-bold
-                        uppercase
-                        leading-[0.68]
-                        tracking-[-0.1em]
-
-                        sm:text-[clamp(10rem,29vw,31rem)]
-                      "
-                    >
-                      {letter}
-                    </motion.span>
-                  </div>
-                )}
-
-                {/* ====================================================== */}
-                {/* E — Outline                                            */}
-                {/* ====================================================== */}
-
-                {index === 1 && (
-                  <span
-                    className={`
-                      block
-                      origin-bottom
-
-                      font-display
-                      text-[clamp(6.5rem,28vw,31rem)]
-                      font-bold
-                      uppercase
-                      leading-[0.68]
-                      tracking-[-0.1em]
-
-                      text-foreground
-
-                      transition-all
-                      duration-300
-
-                      sm:text-[clamp(10rem,29vw,31rem)]
-
-                      ${
-                        isActive
-                          ? `
-                            md:text-transparent
-                            md:[-webkit-text-stroke:2px_var(--text-primary)]
-                          `
-                          : `
-                            md:[-webkit-text-stroke:0px_transparent]
-                          `
-                      }
-                    `}
-                  >
-                    {letter}
-                  </span>
-                )}
-
-                {/* ====================================================== */}
-                {/* O — Gradient                                           */}
-                {/* ====================================================== */}
-
-                {index === 2 && (
-                  <span
-                    className={`
-                      block
-                      origin-bottom
-
-                      font-display
-                      text-[clamp(6.5rem,28vw,31rem)]
-                      font-bold
-                      uppercase
-                      leading-[0.68]
-                      tracking-[-0.1em]
-
-                      text-foreground
-
-                      transition-all
-                      duration-500
-
-                      sm:text-[clamp(10rem,29vw,31rem)]
-
-                      ${
-                        isActive
-                          ? `
-                            md:bg-[linear-gradient(135deg,#ff3d00_0%,#ff006e_30%,#8338ec_65%,#00b4d8_100%)]
-                            md:bg-clip-text
-                            md:text-transparent
-                            md:[-webkit-background-clip:text]
-                            md:[-webkit-text-fill-color:transparent]
-                          `
-                          : ""
-                      }
-                    `}
-                  >
-                    {letter}
-                  </span>
-                )}
-
-                {/* ====================================================== */}
-                {/* N — Serif italic                                       */}
-                {/* ====================================================== */}
-
-                {index === 3 && (
-                  <span
-                    className={`
-                      block
-                      origin-bottom
-
-                      text-[clamp(6.5rem,28vw,31rem)]
-                      font-bold
-                      uppercase
-                      leading-[0.68]
-                      tracking-[-0.1em]
-
-                      text-foreground
-
-                      transition-all
-                      duration-300
-
-                      sm:text-[clamp(10rem,29vw,31rem)]
-
-                      ${
-                        isActive
-                          ? `
-                            md:font-serif
-                            md:italic
-                          `
-                          : `
-                            font-display
-                            not-italic
-                          `
-                      }
-                    `}
-                  >
-                    {letter}
-                  </span>
-                )}
-
-                {/* ====================================================== */}
-                {/* A — Ghost                                              */}
-                {/* ====================================================== */}
-
-                {index === 4 && (
-                  <div
-                    className="
-                      relative
-                      flex h-full w-full
-                      items-end
-                      justify-center
-                    "
-                  >
-                    <motion.span
-                      aria-hidden
-                      initial={false}
-                      animate={{
-                        opacity:
-                          isActive
-                            ? 0.18
-                            : 0,
-                        x:
-                          isActive
-                            ? 14
-                            : 0,
-                        y:
-                          isActive
-                            ? -12
-                            : 0,
-                      }}
-                      transition={{
-                        type: "spring",
-                        stiffness: 220,
-                        damping: 20,
-                      }}
-                      className="
-                        absolute
-                        hidden
-                        origin-bottom
-
-                        font-display
-                        text-[clamp(10rem,29vw,31rem)]
-                        font-bold
-                        uppercase
-                        leading-[0.68]
-                        tracking-[-0.1em]
-                        text-foreground
-
-                        md:block
-                      "
-                    >
-                      {letter}
-                    </motion.span>
-
-                    <motion.span
-                      animate={{
-                        x:
-                          isActive
-                            ? -5
-                            : 0,
-                        y:
-                          isActive
-                            ? 3
-                            : 0,
-                      }}
-                      transition={{
-                        type: "spring",
-                        stiffness: 220,
-                        damping: 20,
-                      }}
-                      className="
-                        relative z-10
-                        block
-                        origin-bottom
-
-                        font-display
-                        text-[clamp(6.5rem,28vw,31rem)]
-                        font-bold
-                        uppercase
-                        leading-[0.68]
-                        tracking-[-0.1em]
-                        text-foreground
-
-                        sm:text-[clamp(10rem,29vw,31rem)]
-                      "
-                    >
-                      {letter}
-                    </motion.span>
-                  </div>
-                )}
-              </div>
-            );
-          }
-        )}
+          </div>
+        ))}
       </motion.div>
     </section>
   );

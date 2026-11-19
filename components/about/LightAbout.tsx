@@ -1,13 +1,10 @@
-"use client";
-
-import {
-  motion,
-  type Variants,
-} from "framer-motion";
+import { Plus } from "lucide-react";
+import type { CSSProperties } from "react";
+import styles from "./LightAbout.module.css";
 
 const focusItems = [
   {
-    number: "01",
+    paper: "#ebd9b4",
     title: "Web Development",
     text: "From polished interfaces to complete responsive web experiences.",
     tools: [
@@ -21,7 +18,7 @@ const focusItems = [
     ],
   },
   {
-    number: "02",
+    paper: "#e9c9cd",
     title: "UI / UX & Product",
     text: "Turning ideas into intuitive products, systems and interactions.",
     tools: [
@@ -33,7 +30,7 @@ const focusItems = [
     ],
   },
   {
-    number: "03",
+    paper: "#dbe2cb",
     title: "Brand & Creative",
     text: "Building visual worlds that give digital products personality.",
     tools: [
@@ -45,7 +42,7 @@ const focusItems = [
     ],
   },
   {
-    number: "04",
+    paper: "var(--front-paper)",
     title: "Apps & Emerging Tech",
     text: "Exploring mobile, spatial interfaces and new ways to interact.",
     tools: [
@@ -59,466 +56,64 @@ const focusItems = [
   },
 ];
 
-/* -------------------------------------------------------------------------- */
-/* Motion                                                                     */
-/* -------------------------------------------------------------------------- */
-
-const containerVariants: Variants = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.08,
-    },
-  },
-};
-
-const itemVariants: Variants = {
-  hidden: {
-    opacity: 0,
-    y: 18,
-  },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.65,
-      ease: [0.22, 1, 0.36, 1],
-    },
-  },
-};
-
-/* -------------------------------------------------------------------------- */
-/* Light About                                                                */
-/* -------------------------------------------------------------------------- */
-
 export default function LightAbout() {
   return (
     <section
       id="about"
-      className="
-        relative
-        overflow-hidden
-        px-5 py-20
-        sm:px-6 sm:py-28
-        lg:py-36
-      "
+      aria-labelledby="light-about-title"
+      className="px-5 py-20 sm:px-6 sm:py-28 lg:py-36"
     >
       <div className="container">
-        <div className="mx-auto max-w-[1240px]">
-
-          {/* ---------------------------------------------------------------- */}
-          {/* Section header                                                   */}
-          {/* ---------------------------------------------------------------- */}
-
-          <motion.div
-            initial={{
-              opacity: 0,
-              y: 14,
-            }}
-            whileInView={{
-              opacity: 1,
-              y: 0,
-            }}
-            viewport={{
-              once: true,
-              amount: 0.5,
-            }}
-            transition={{
-              duration: 0.6,
-              ease: [0.22, 1, 0.36, 1],
-            }}
-            className="
-              flex
-              items-center
-              justify-between
-              border-b
-              border-foreground
-              pb-3
-            "
-          >
-            <p
-              className="
-                font-mono
-                text-[0.58rem]
-                font-medium
-                uppercase
-                tracking-[0.2em]
-                text-foreground
-                sm:text-[0.65rem]
-              "
-            >
-              About / 01
+        <div className="mx-auto grid max-w-[1240px] items-start gap-12 border-t border-foreground pt-5 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14">
+          <div className="lg:pt-6">
+            <p className="font-mono text-xs uppercase tracking-[0.18em]">
+              About
             </p>
-
-            <p
-              className="
-                hidden
-                font-mono
-                text-[0.58rem]
-                uppercase
-                tracking-[0.18em]
-                text-muted-foreground
-                sm:block
-              "
+            <h2
+              id="light-about-title"
+              className="mt-6 font-display text-[clamp(2.6rem,6.5vw,6rem)] font-medium uppercase leading-[0.88] tracking-[-0.075em]"
             >
-              Developer · Designer
+              Developer &amp;
+              <br />
+              Designer.
+            </h2>
+            <p className="mt-6 max-w-[36ch] leading-relaxed text-muted-foreground sm:text-lg">
+              I work across web, mobile, product design and visual direction, taking
+              ideas from early concepts to thoughtful, polished digital experiences.
             </p>
-          </motion.div>
+            <p className="mt-6 font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+              Hamburg · Germany
+            </p>
+          </div>
 
-          {/* ---------------------------------------------------------------- */}
-          {/* Intro                                                            */}
-          {/* ---------------------------------------------------------------- */}
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{
-              once: true,
-              amount: 0.25,
-            }}
-            variants={containerVariants}
-            className="
-              grid
-              gap-10
-              border-b
-              border-border
-              py-10
-
-              sm:py-12
-
-              lg:grid-cols-12
-              lg:gap-8
-              lg:py-14
-            "
-          >
-            <motion.div
-              variants={itemVariants}
-              className="
-                lg:col-span-7
-              "
-            >
-              <h2
-                className="
-                  max-w-[800px]
-
-                  font-display
-                  text-[clamp(3rem,8vw,7rem)]
-                  font-medium
-                  uppercase
-                  leading-[0.86]
-                  tracking-[-0.075em]
-                  text-foreground
-                "
-              >
-                Developer &
-                <br />
-                Designer.
-              </h2>
-            </motion.div>
-
-            <motion.div
-              variants={itemVariants}
-              className="
-                flex
-                items-end
-
-                lg:col-span-4
-                lg:col-start-9
-              "
-            >
-              <div className="max-w-[390px]">
-                <p
-                  className="
-                    text-[0.95rem]
-                    leading-7
-                    text-muted-foreground
-
-                    sm:text-[1.05rem]
-                    sm:leading-8
-                  "
-                >
-                  I work across web, mobile,
-                  product design and visual
-                  direction — taking ideas from
-                  early concepts to thoughtful,
-                  polished digital experiences.
-                </p>
-              </div>
-            </motion.div>
-          </motion.div>
-
-          {/* ---------------------------------------------------------------- */}
-          {/* Disciplines                                                      */}
-          {/* ---------------------------------------------------------------- */}
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{
-              once: true,
-              amount: 0.1,
-            }}
-            variants={containerVariants}
-          >
+          <div className={styles.stack} role="group" aria-label="Areas of work">
             {focusItems.map((item) => (
-              <motion.div
-                key={item.number}
-                variants={itemVariants}
-                className="
-                  group
-                  relative
-                  grid
-                  gap-5
-                  overflow-hidden
-                  border-b
-                  border-border
-                  py-7
-                  px-4
-
-                  sm:py-9
-
-                  lg:grid-cols-12
-                  lg:gap-8
-                  lg:py-10
-                "
+              <details
+                key={item.title}
+                name="light-about-disciplines"
+                className={styles.folder}
+                style={{
+                  "--folder-paper": item.paper,
+                } as CSSProperties}
               >
-                {/* Hover background */}
-
-                <div
-                  aria-hidden="true"
-                  className="
-                    pointer-events-none
-                    absolute
-                    inset-0
-
-                    origin-left
-                    scale-x-0
-
-                    bg-foreground
-
-                    transition-transform
-                    duration-[550ms]
-                    ease-[cubic-bezier(0.22,1,0.36,1)]
-
-                    group-hover:scale-x-100
-                  "
-                />
-
-                {/* Number */}
-
-                <div
-                  className="
-                    relative
-                    z-10
-
-                    lg:col-span-1
-                  "
-                >
-                  <span
-                    className="
-                      font-mono
-                      text-[0.58rem]
-                      uppercase
-                      tracking-[0.18em]
-                      text-muted-foreground
-
-                      transition-colors
-                      duration-300
-
-                      group-hover:text-background/55
-                    "
-                  >
-                    {item.number}
-                  </span>
-                </div>
-
-                {/* Title */}
-
-                <div
-                  className="
-                    relative
-                    z-10
-
-                    lg:col-span-4
-                  "
-                >
-                  <h3
-                    className="
-                      max-w-[300px]
-
-                      font-display
-                      text-[1.65rem]
-                      font-medium
-                      leading-[0.95]
-                      tracking-[-0.055em]
-                      text-foreground
-
-                      transition-[color,transform]
-                      duration-500
-                      ease-[cubic-bezier(0.22,1,0.36,1)]
-
-                      group-hover:translate-x-2
-                      group-hover:text-background
-
-                      sm:text-[2rem]
-                    "
-                  >
+                <summary className={styles.summary}>
+                  <span className={styles.tab}>
                     {item.title}
-                  </h3>
-                </div>
-
-                {/* Description */}
-
-                <div
-                  className="
-                    relative
-                    z-10
-
-                    lg:col-span-3
-                  "
-                >
-                  <p
-                    className="
-                      max-w-[300px]
-
-                      text-[0.82rem]
-                      leading-6
-                      text-muted-foreground
-
-                      transition-colors
-                      duration-300
-
-                      group-hover:text-background/65
-
-                      sm:text-sm
-                    "
-                  >
+                    <Plus size={16} aria-hidden="true" className={styles.icon} />
+                  </span>
+                </summary>
+                <div className={styles.sheet}>
+                  <p className="font-accent text-[clamp(1.45rem,3.2vw,2.4rem)] leading-tight">
                     {item.text}
                   </p>
+                  <ul aria-label="Tools and skills" className={styles.tools}>
+                    {item.tools.map((tool) => <li key={tool}>{tool}</li>)}
+                  </ul>
                 </div>
-
-                {/* Tools */}
-
-                <div
-                  className="
-                    relative
-                    z-10
-
-                    lg:col-span-4
-                  "
-                >
-                  <div
-                    className="
-                      flex
-                      flex-wrap
-                      items-center
-                      gap-x-2.5
-                      gap-y-1.5
-                    "
-                  >
-                    {item.tools.map(
-                      (tool, index) => (
-                        <div
-                          key={tool}
-                          className="
-                            flex
-                            items-center
-                            gap-2.5
-                          "
-                        >
-                          <span
-                            className="
-                              font-mono
-                              text-[0.58rem]
-                              uppercase
-                              tracking-[0.1em]
-                              text-muted-foreground
-
-                              transition-colors
-                              duration-300
-
-                              group-hover:text-background/70
-                            "
-                          >
-                            {tool}
-                          </span>
-
-                          {index <
-                            item.tools.length - 1 && (
-                            <span
-                              aria-hidden="true"
-                              className="
-                                h-[2px]
-                                w-[2px]
-                                rounded-full
-
-                                bg-muted-foreground/40
-
-                                transition-colors
-                                duration-300
-
-                                group-hover:bg-background/35
-                              "
-                            />
-                          )}
-                        </div>
-                      )
-                    )}
-                  </div>
-                </div>
-              </motion.div>
+              </details>
             ))}
-          </motion.div>
-
-          {/* ---------------------------------------------------------------- */}
-          {/* Bottom                                                           */}
-          {/* ---------------------------------------------------------------- */}
-
-          <motion.div
-            initial={{
-              opacity: 0,
-            }}
-            whileInView={{
-              opacity: 1,
-            }}
-            viewport={{
-              once: true,
-            }}
-            transition={{
-              duration: 0.6,
-              delay: 0.1,
-            }}
-            className="
-              flex
-              items-center
-              justify-between
-              pt-4
-            "
-          >
-            <span
-              className="
-                font-mono
-                text-[0.5rem]
-                uppercase
-                tracking-[0.18em]
-                text-muted-foreground/60
-              "
-            >
-              Hamburg · Germany
-            </span>
-
-            <span
-              className="
-                font-mono
-                text-[0.5rem]
-                uppercase
-                tracking-[0.18em]
-                text-muted-foreground/60
-              "
-            >
-              04 disciplines
-            </span>
-          </motion.div>
+            <div className={styles.frontCard} aria-hidden="true" />
+          </div>
         </div>
       </div>
     </section>

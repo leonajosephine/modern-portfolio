@@ -1,0 +1,178 @@
+.stack {
+  --cardstock: url("/images/about/archival-cardstock.webp");
+  --front-paper: #e7dccc;
+  isolation: isolate;
+  color: #272019;
+}
+
+@media (min-width: 64rem) {
+  .stack {
+    padding-top: clamp(1.25rem, 3vw, 2.75rem);
+  }
+}
+
+.folder {
+  --tab-offset: clamp(0.55rem, 4vw, 2rem);
+  --tab-width: min(13.75rem, calc(100% - 2 * var(--tab-offset)));
+  --tab-end: calc(var(--tab-offset) + var(--tab-width));
+  position: relative;
+  isolation: isolate;
+  padding-bottom: 0.85rem;
+  filter: drop-shadow(0 -2px 3px rgb(50 33 24 / 18%));
+}
+
+.folder + .folder {
+  margin-top: 0.2rem;
+}
+
+.folder:has(+ .folder)::before {
+  /* Extend the paper behind the next tab without moving either folder. */
+  bottom: -3rem;
+}
+
+.folder[open] {
+  padding-bottom: 2.4rem;
+}
+
+.folder::before,
+.frontCard {
+  background:
+    linear-gradient(
+      color-mix(in srgb, var(--folder-paper) 74%, transparent),
+      color-mix(in srgb, var(--folder-paper) 74%, transparent)
+    ),
+    var(--cardstock) center top / max(100%, 510px) auto var(--folder-paper);
+}
+
+.folder::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: 0 0 0.36rem 0.36rem;
+  clip-path: polygon(
+    0 2.7rem,
+    calc(var(--tab-offset) - 0.2rem) 2.7rem,
+    calc(var(--tab-offset) + 0.24rem) 2.52rem,
+    calc(var(--tab-offset) + 0.48rem) 2.2rem,
+    calc(var(--tab-offset) + 0.9rem) 0.48rem,
+    calc(var(--tab-offset) + 1.21rem) 0.13rem,
+    calc(var(--tab-offset) + 1.61rem) 0,
+    calc(var(--tab-end) - 1.61rem) 0,
+    calc(var(--tab-end) - 1.21rem) 0.13rem,
+    calc(var(--tab-end) - 0.9rem) 0.48rem,
+    calc(var(--tab-end) - 0.48rem) 2.2rem,
+    calc(var(--tab-end) - 0.24rem) 2.52rem,
+    calc(var(--tab-end) + 0.2rem) 2.7rem,
+    100% 2.7rem,
+    100% 100%,
+    0 100%
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.folder:nth-child(even)::before {
+  transform: scaleX(-1);
+}
+
+.summary {
+  display: flex;
+  align-items: flex-start;
+  min-height: 4.25rem;
+  padding-inline: var(--tab-offset);
+  list-style: none;
+  cursor: pointer;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.folder:nth-child(even) > .summary {
+  justify-content: flex-end;
+}
+
+.tab {
+  display: inline-flex;
+  width: min(13.75rem, 100%);
+  min-height: 2.7rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 0.4rem 1.25rem;
+  font: 600 0.72rem / 1.3 var(--font-code), monospace;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.summary:focus-visible {
+  outline: none;
+}
+
+.summary:is(:hover, :focus-visible) .tab {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.icon {
+  flex: none;
+}
+
+.folder[open] .icon {
+  transform: rotate(45deg);
+}
+
+.sheet {
+  position: relative;
+  margin: -0.68rem clamp(0.55rem, 3vw, 1.5rem) 0;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #ded7ca;
+  border-radius: 0.22rem;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 23px, rgb(100 81 61 / 5%) 23px 24px),
+    linear-gradient(rgb(255 250 241 / 82%), rgb(255 250 241 / 82%)),
+    var(--cardstock) center / cover #fffaf1;
+  box-shadow: 0 2px 0 -1px #ede4d6, 0 6px 0 -3px #fffaf1, 0 10px 18px -8px #624b3670;
+}
+
+.frontCard {
+  --folder-paper: var(--front-paper);
+  position: relative;
+  min-height: clamp(4.5rem, 10vw, 7rem);
+  margin-top: -0.35rem;
+  border: 1px solid rgb(101 70 54 / 18%);
+  border-radius: 0.1rem 0.3rem 0.38rem 0.38rem;
+  box-shadow: 0 -3px 8px rgb(50 33 24 / 13%), 0 5px 0 -2px #ccb199, 0 13px 21px -10px #624b3670;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+  margin-top: 1.3rem;
+  font: 500 0.72rem / 1.4 var(--font-code), monospace;
+}
+
+.tools li {
+  padding: 0.25rem 0.52rem;
+  border: 1px solid #d7ccbd;
+  border-radius: 0.18rem;
+  background: #fffaf1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .folder[open] .sheet {
+    animation: lift-sheet 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .icon {
+    transition: transform 180ms ease-out;
+  }
+}
+
+@keyframes lift-sheet {
+  from {
+    opacity: 0.5;
+    transform: translateY(0.65rem);
+  }
+}
