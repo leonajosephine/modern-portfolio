@@ -1511,18 +1511,17 @@ export const projects: Project[] = [
     size: "normal",
   },
 
-  // CRUMB draft — activate once cover and hero images have been selected.
-  /*
   {
     slug: "crumb",
     title: "CRUMB",
     short:
       "A sandwich shop brand concept with a playful wordmark, hand-drawn food illustrations and a blue-and-white identity that carries from packaging to the shop itself.",
-    cover: "/images/crumb/cover.webp",
+    cover: "/images/crumb/hero.webp",
     hero: {
       type: "image",
       src: "/images/crumb/hero.webp",
       alt: "CRUMB sandwich shop brand identity and packaging concept",
+      aspectRatio: "3 / 2",
     },
     categories: ["design"],
     tags: ["Brand Identity", "Graphic Design", "Packaging", "Art Direction", "Hospitality"],
@@ -1533,12 +1532,12 @@ export const projects: Project[] = [
     },
     links: [
       {
-        label: "Figma Design",
+        label: "Figma Board",
         href: "https://www.figma.com/design/TE65GXOF73yoBHruxl818D?node-id=169-2",
         kind: "figma",
       },
       {
-        label: "Brand Presentation",
+        label: "Figma Slides",
         href: "https://www.figma.com/deck/RixjG3memV403jg37q5KXt/CRUMB--Brand-Presentation?node-id=2-2&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
         kind: "figma",
       },
@@ -1565,11 +1564,39 @@ export const projects: Project[] = [
         title: "Tools & Deliverables",
         items: ["Figma", "Brand Guidelines", "Brand Presentation", "AI-assisted Concept Mockups"],
       },
+      {
+        type: "gallery",
+        title: "Identity & Graphic Language",
+        items: [
+          { type: "image", src: "/images/crumb/identity.png", alt: "CRUMB custom wordmark in blue, white and black", span: "full", aspectRatio: "8 / 5", fit: "contain" },
+          { type: "image", src: "/images/crumb/palette.png", alt: "CRUMB palette with blue, white, red and ink", aspectRatio: "8 / 5", fit: "contain" },
+          { type: "image", src: "/images/crumb/illustrations.png", alt: "Hand-drawn ingredient illustrations, red checks and blue stripes", aspectRatio: "8 / 5", fit: "contain" },
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Packaging & Everyday Details",
+        items: [
+          { type: "image", src: "/images/crumb/pocket.webp", alt: "Sandwich in a CRUMB illustrated paper pocket", aspectRatio: "3 / 2", fit: "contain" },
+          { type: "image", src: "/images/crumb/coffee.webp", alt: "CRUMB coffee cups with oversized blue lettering", aspectRatio: "3 / 2", fit: "contain" },
+          { type: "image", src: "/images/crumb/tea.webp", alt: "Classic Lemon and Peachy Hibiscus iced tea packaging", aspectRatio: "3 / 2", fit: "contain" },
+          { type: "image", src: "/images/crumb/stickers.webp", alt: "CRUMB logo, ingredient and checkerboard stickers", aspectRatio: "1620 / 971", fit: "contain" },
+          { type: "image", src: "/images/crumb/menu.webp", alt: "CRUMB tabletop menu concept with sandwiches, iced tea and coffee", aspectRatio: "3 / 2", fit: "contain" },
+          { type: "image", src: "/images/crumb/dining.webp", alt: "CRUMB dine-in concept with illustrated tableware and sandwiches", aspectRatio: "3 / 2", fit: "contain" },
+        ],
+      },
+      {
+        type: "gallery",
+        title: "The Brand in the World",
+        items: [
+          { type: "image", src: "/images/crumb/posters.webp", alt: "Nine CRUMB food campaign posters on a street billboard", span: "full", aspectRatio: "1478 / 1064", fit: "contain" },
+          { type: "image", src: "/images/crumb/interior.webp", alt: "CRUMB sandwich shop interior concept with stainless steel counter and warm seating", aspectRatio: "3 / 2", fit: "contain" },
+          { type: "image", src: "/images/crumb/storefront.webp", alt: "CRUMB corner shop exterior with blue-and-white awning and campaign posters", aspectRatio: "3 / 2", fit: "contain" },
+        ],
+      },
     ],
     size: "normal",
   },
-  */
-
   // ---------------------------------------------------------------------------
   // TEMPORARILY HIDDEN PROJECTS
   // Keep these objects inside the file so they can be reactivated later.
