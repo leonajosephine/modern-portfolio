@@ -1511,6 +1511,65 @@ export const projects: Project[] = [
     size: "normal",
   },
 
+  // CRUMB draft — activate once cover and hero images have been selected.
+  /*
+  {
+    slug: "crumb",
+    title: "CRUMB",
+    short:
+      "A sandwich shop brand concept with a playful wordmark, hand-drawn food illustrations and a blue-and-white identity that carries from packaging to the shop itself.",
+    cover: "/images/crumb/cover.webp",
+    hero: {
+      type: "image",
+      src: "/images/crumb/hero.webp",
+      alt: "CRUMB sandwich shop brand identity and packaging concept",
+    },
+    categories: ["design"],
+    tags: ["Brand Identity", "Graphic Design", "Packaging", "Art Direction", "Hospitality"],
+    meta: {
+      role: "Brand Designer & Art Director",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    links: [
+      {
+        label: "Figma Design",
+        href: "https://www.figma.com/design/TE65GXOF73yoBHruxl818D?node-id=169-2",
+        kind: "figma",
+      },
+      {
+        label: "Brand Presentation",
+        href: "https://www.figma.com/deck/RixjG3memV403jg37q5KXt/CRUMB--Brand-Presentation?node-id=2-2&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+        kind: "figma",
+      },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "A Brand Built Around a Good Sandwich",
+        body:
+          "CRUMB is a self-initiated sandwich shop concept built around fresh food and an approachable visual identity. A custom wordmark, blue-and-white palette and warm red accents give the brand a recognisable character across print, packaging and physical spaces.",
+      },
+      {
+        type: "bullets",
+        title: "Identity & Applications",
+        items: [
+          "Wordmark, colour palette and a type system pairing Manrope with IBM Plex Mono",
+          "Hand-drawn ingredient illustrations, patterns and food-led campaign posters",
+          "Sandwich packaging, carry bags, coffee cups, iced tea cups, stickers and menus",
+          "Dine-in details, interior and storefront mockups extending the identity into a complete shop concept",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tools & Deliverables",
+        items: ["Figma", "Brand Guidelines", "Brand Presentation", "AI-assisted Concept Mockups"],
+      },
+    ],
+    size: "normal",
+  },
+  */
+
   // ---------------------------------------------------------------------------
   // TEMPORARILY HIDDEN PROJECTS
   // Keep these objects inside the file so they can be reactivated later.
