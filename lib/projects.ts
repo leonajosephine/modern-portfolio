@@ -1519,7 +1519,7 @@ export const projects: Project[] = [
     cover: "/images/crumb/poster-05-melt-down-alternate.webp",
     hero: {
       type: "image",
-      src: "/images/crumb/hero.webp",
+      src: "/images/crumb/packaging-current.webp",
       alt: "CRUMB sandwich shop brand identity and packaging concept",
       aspectRatio: "3 / 2",
     },
@@ -1565,33 +1565,6 @@ export const projects: Project[] = [
         items: ["Figma", "Brand Guidelines", "Brand Presentation", "AI-assisted Concept Mockups"],
       },
       {
-        "type": "gallery",
-        "title": "Selected Posters",
-        "items": [
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-05-melt-down-alternate.webp",
-            "alt": "CRUMB poster — melt down alternate",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-05-melt-down.webp",
-            "alt": "CRUMB poster — melt down",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-22-four-the-love-of-cheese.webp",
-            "alt": "CRUMB poster — four the love of cheese",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          }
-        ]
-      },
-      {
         type: "gallery",
         title: "Identity & Graphic Language",
         items: [
@@ -1621,152 +1594,6 @@ export const projects: Project[] = [
           { type: "image", src: "/images/crumb/interior.webp", alt: "CRUMB sandwich shop interior concept with stainless steel counter and warm seating", aspectRatio: "1536 / 1024", fit: "contain" },
           { type: "image", src: "/images/crumb/storefront.webp", alt: "CRUMB corner shop exterior with blue-and-white awning and campaign posters", aspectRatio: "1536 / 1024", fit: "contain" },
         ],
-      },
-      {
-        "type": "gallery",
-        "title": "Poster Collection",
-        "items": [
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-01-good-stuff.webp",
-            "alt": "CRUMB poster — good stuff",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-02-the-classic.webp",
-            "alt": "CRUMB poster — the classic",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-03-sandwich-repeat.webp",
-            "alt": "CRUMB poster — sandwich repeat",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-04-green-and-good.webp",
-            "alt": "CRUMB poster — green and good",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-06-fresh-thinking.webp",
-            "alt": "CRUMB poster — fresh thinking",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-07-meet-your-lunch.webp",
-            "alt": "CRUMB poster — meet your lunch",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-08-bread-filling-feeling.webp",
-            "alt": "CRUMB poster — bread filling feeling",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-06-fresh-thinking-alternate.webp",
-            "alt": "CRUMB poster — fresh thinking alternate",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-17-lunch-but-better.webp",
-            "alt": "CRUMB poster — lunch but better",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-18-lunch-break.webp",
-            "alt": "CRUMB poster — lunch break",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-09-pastrami-please.webp",
-            "alt": "CRUMB poster — pastrami please",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-10-high-standards.webp",
-            "alt": "CRUMB poster — high standards",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-11-bread-winner.webp",
-            "alt": "CRUMB poster — bread winner",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-12-the-long-way.webp",
-            "alt": "CRUMB poster — the long way",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-13-a-little-green.webp",
-            "alt": "CRUMB poster — a little green",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-14-good-from-the-start.webp",
-            "alt": "CRUMB poster — good from the start",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-15-layers-of-good-stuff.webp",
-            "alt": "CRUMB poster — layers of good stuff",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-16-come-hungry.webp",
-            "alt": "CRUMB poster — come hungry",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-21-quattro-formaggi.webp",
-            "alt": "CRUMB poster — quattro formaggi",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          },
-          {
-            "type": "image",
-            "src": "/images/crumb/poster-23-four-cheeses-one-good-idea.webp",
-            "alt": "CRUMB poster — four cheeses one good idea",
-            "aspectRatio": "840 / 1188",
-            "fit": "contain"
-          }
-        ]
       },
     ],
     size: "normal",
