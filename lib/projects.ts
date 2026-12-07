@@ -1598,6 +1598,58 @@ export const projects: Project[] = [
     ],
     size: "normal",
   },
+  {
+    slug: "claye",
+    title: "Claye",
+    short:
+      "A ceramics atelier brand concept built around expressive handwriting, floral ink drawings and sculptural everyday objects — with a tactile identity that feels as personal as the pieces.",
+    cover: "/images/claye/mugs.webp",
+    hero: {
+      type: "image",
+      src: "/images/claye/mugs.webp",
+      alt: "Claye ceramic mug concept studies with irregular cream glaze and silver-framed pastel ornaments",
+      aspectRatio: "1448 / 1086",
+    },
+    categories: ["design"],
+    tags: ["Brand Identity", "Art Direction", "Packaging", "Editorial Design", "Ceramics"],
+    meta: {
+      role: "Brand Designer & Art Director",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    links: [
+      {
+        label: "Figma Board",
+        href: "https://www.figma.com/design/4XRjNt62k4Hpwn3vZxT3Ev?node-id=36-2",
+        kind: "figma",
+      },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "A Little Piece of the Atelier",
+        body:
+          "Claye is a self-initiated brand concept for a ceramics atelier offering one-off pieces and small, changing editions. The identity brings together a handwritten wordmark, loose floral illustrations and quiet editorial layouts, reflecting the individuality of the objects.",
+      },
+      {
+        type: "bullets",
+        title: "Identity & Brand World",
+        items: [
+          "Custom handwritten lettering paired with Azeret Mono details and selective calligraphic accents",
+          "A palette of warm ivory, butter yellow, powder blue, dusty pink and muted berry",
+          "Floral drawings across carry bags, tissue paper, belly bands, stickers and greeting cards",
+          "Art direction for sculptural ceramics, distinctive glazes and silver-painted relief details",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tools & Deliverables",
+        items: ["Figma", "Visual Identity", "Packaging Artwork", "AI-assisted Product & Brand Mockups"],
+      },
+    ],
+    size: "normal",
+  },
+
   // ---------------------------------------------------------------------------
   // TEMPORARILY HIDDEN PROJECTS
   // Keep these objects inside the file so they can be reactivated later.
