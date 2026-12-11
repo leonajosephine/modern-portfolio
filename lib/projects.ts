@@ -1596,58 +1596,246 @@ export const projects: Project[] = [
         ],
       },
     ],
-    size: "normal",
+    size: "tall",
   },
   {
-    slug: "claye",
-    title: "Claye",
-    short:
-      "A ceramics atelier brand concept built around expressive handwriting, floral ink drawings and sculptural everyday objects — with a tactile identity that feels as personal as the pieces.",
-    cover: "/images/claye/mugs.webp",
-    hero: {
-      type: "image",
-      src: "/images/claye/mugs.webp",
-      alt: "Claye ceramic mug concept studies with irregular cream glaze and silver-framed pastel ornaments",
-      aspectRatio: "1448 / 1086",
+    "slug": "claye",
+    "title": "Claye",
+    "short": "An editorial identity for a ceramics atelier, bringing expressive handwriting and floral ink drawings to packaging, social content and the Atelier Notes magazine series.",
+    "cover": "/images/claye/magazine-silver-c886b2da48.webp",
+    "hero": {
+      "type": "image",
+      "src": "/images/claye/magazine-laptop-cover-be20df0a41.webp",
+      "alt": "Claye Atelier Notes Silver Fantasy cover presented on a laptop mockup",
+      "span": "full",
+      "aspectRatio": "1448 / 1086",
+      "fit": "contain"
     },
-    categories: ["design"],
-    tags: ["Brand Identity", "Art Direction", "Packaging", "Editorial Design", "Ceramics"],
-    meta: {
-      role: "Brand Designer & Art Director",
-      year: "2026",
-      team: "Personal Concept",
+    "categories": [
+      "design"
+    ],
+    "tags": [
+      "Brand Identity",
+      "Art Direction",
+      "Packaging",
+      "Editorial Design",
+      "Social Media",
+      "Ceramics"
+    ],
+    "meta": {
+      "role": "Brand Designer & Art Director",
+      "year": "2026",
+      "team": "Personal Concept"
     },
-    links: [
+    "links": [
       {
-        label: "Figma Board",
-        href: "https://www.figma.com/design/4XRjNt62k4Hpwn3vZxT3Ev?node-id=36-2",
-        kind: "figma",
+        "label": "Figma Brand World",
+        "href": "https://www.figma.com/design/4XRjNt62k4Hpwn3vZxT3Ev?node-id=202-2",
+        "kind": "figma"
       },
+      {
+        "label": "Figma Design Overview",
+        "href": "https://www.figma.com/design/4XRjNt62k4Hpwn3vZxT3Ev?node-id=210-2",
+        "kind": "figma"
+      }
     ],
-    blocks: [
+    "blocks": [
       {
-        type: "text",
-        title: "A Little Piece of the Atelier",
-        body:
-          "Claye is a self-initiated brand concept for a ceramics atelier offering one-off pieces and small, changing editions. The identity brings together a handwritten wordmark, loose floral illustrations and quiet editorial layouts, reflecting the individuality of the objects.",
+        "type": "text",
+        "title": "A Little Piece of the Atelier",
+        "body": "Claye is a self-initiated brand concept for a ceramics atelier centred on individual pieces and small, changing editions. Hand-drawn wordmarks, floral ink drawings and tactile paper create a personal identity across physical and editorial applications."
       },
       {
-        type: "bullets",
-        title: "Identity & Brand World",
-        items: [
-          "Custom handwritten lettering paired with Azeret Mono details and selective calligraphic accents",
-          "A palette of warm ivory, butter yellow, powder blue, dusty pink and muted berry",
-          "Floral drawings across carry bags, tissue paper, belly bands, stickers and greeting cards",
-          "Art direction for sculptural ceramics, distinctive glazes and silver-painted relief details",
-        ],
+        "type": "bullets",
+        "title": "Identity & Applications",
+        "items": [
+          "Two handwritten wordmarks, floral illustrations and a palette of paper, warm ink and soft colour accents",
+          "Azeret Mono for details, Pinyon Script for expressive accents and La Belle Aurore for personal notes",
+          "Carry bags, ceramic gift boxes, patterned tissue, paper bands, stickers, greeting cards and business cards",
+          "A nine-post Instagram grid and three Atelier Notes magazine covers with editorial spreads",
+          "Art direction for ceramic forms, glazes, silver details and a furnished atelier concept"
+        ]
       },
       {
-        type: "stack",
-        title: "Tools & Deliverables",
-        items: ["Figma", "Visual Identity", "Packaging Artwork", "AI-assisted Product & Brand Mockups"],
+        "type": "stack",
+        "title": "Tools & Deliverables",
+        "items": [
+          "Figma",
+          "Visual Identity",
+          "Packaging Artwork",
+          "Editorial Layouts",
+          "Social Media Design",
+          "AI-assisted Product & Brand Mockups"
+        ]
       },
+      {
+        "type": "gallery",
+        "title": "Identity & Graphic Language",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/claye/identity-50e66322e8.webp",
+            "alt": "Claye sweeping and compact handwritten wordmarks",
+            "span": "full",
+            "aspectRatio": "2360 / 643",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/palette-3c3948065b.webp",
+            "alt": "Claye six-colour palette of paper, butter, powder blue, blush, berry and ink",
+            "span": "single",
+            "aspectRatio": "2360 / 304",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/typography-6ac793ce49.webp",
+            "alt": "Claye typographic roles for Azeret Mono, Pinyon Script and La Belle Aurore",
+            "span": "single",
+            "aspectRatio": "2358 / 274",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/illustrations-1eefaa8cee.webp",
+            "alt": "Claye floral ink illustrations and atelier seals",
+            "span": "full",
+            "aspectRatio": "2320 / 418",
+            "fit": "contain"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Packaging & Small Details",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/claye/packaging-104da76351.webp",
+            "alt": "Claye carry bag, gift box, floral tissue, paper band, greeting cards and stickers",
+            "span": "full",
+            "aspectRatio": "1536 / 1024",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/cards-4776d0bd01.webp",
+            "alt": "Current Claye business card mockups with handwritten lettering and berry floral illustrations",
+            "span": "single",
+            "aspectRatio": "1150 / 772",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/cards-back-ac65c13978.webp",
+            "alt": "Claye business card reverse with cream typography on berry paper",
+            "span": "single",
+            "aspectRatio": "2528 / 1696",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/cards-stickers-f17e679a07.webp",
+            "alt": "Claye pastel illustrated cards and floral stickers displayed in ceramic holders",
+            "span": "full",
+            "aspectRatio": "4800 / 3200",
+            "fit": "contain"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Atelier Notes & Social",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/claye/cover-editorial-f3848962df.webp",
+            "alt": "Current Atelier Notes Issue 01 printed magazine mockup with an organic berry bowl",
+            "span": "single",
+            "aspectRatio": "1150 / 1541",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/magazine-silver-c886b2da48.webp",
+            "alt": "Current Atelier Notes Issue 03 printed magazine mockup for Silver Fantasy",
+            "span": "single",
+            "aspectRatio": "1150 / 1428",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/instagram-3fc6cb569a.webp",
+            "alt": "Current Claye Instagram grid from the final brand world",
+            "span": "full",
+            "aspectRatio": "1400 / 1407",
+            "fit": "contain"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Product & Material Studies",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/claye/bowls-cb3684c56c.webp",
+            "alt": "Claye bowls and serving pieces shown together as a current product group",
+            "span": "single",
+            "aspectRatio": "1280 / 960",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/vases-216c3c466d.webp",
+            "alt": "Current Claye vase collection in a coordinated group still life",
+            "span": "single",
+            "aspectRatio": "1280 / 960",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/home-objects-9b4ad213f5.webp",
+            "alt": "Claye sculptural bookends and paired candleholders",
+            "span": "single",
+            "aspectRatio": "1536 / 1024",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/mug-e2cecfa7df.webp",
+            "alt": "Claye ceramic mug with speckled natural glaze and pale blue stones in silver settings",
+            "span": "single",
+            "aspectRatio": "2244 / 2804",
+            "fit": "contain"
+          },
+          {
+            "type": "image",
+            "src": "/images/claye/silver-vase-ea61684dec.webp",
+            "alt": "Claye Silver Fantasy sculptural vase",
+            "span": "single",
+            "aspectRatio": "1024 / 1536",
+            "fit": "contain"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Inside the Atelier",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/claye/atelier-97046cc470.webp",
+            "alt": "Furnished Claye ceramics atelier concept with product displays and brand applications",
+            "span": "full",
+            "aspectRatio": "1536 / 1024",
+            "fit": "contain"
+          }
+        ]
+      }
     ],
-    size: "normal",
+    "size": "normal"
   },
 
   // ---------------------------------------------------------------------------
