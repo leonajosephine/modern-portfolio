@@ -1519,9 +1519,9 @@ export const projects: Project[] = [
     cover: "/images/crumb/poster-05-melt-down-alternate.webp",
     hero: {
       type: "image",
-      src: "/images/crumb/packaging-current.webp",
-      alt: "CRUMB sandwich shop brand identity and packaging concept",
-      aspectRatio: "3 / 2",
+      src: "/images/crumb/hero-posters-37c08167e9.webp",
+      alt: "CRUMB sandwich campaign posters displayed in a tiled wall frame",
+      aspectRatio: "1835 / 1024",
     },
     categories: ["design"],
     tags: ["Brand Identity", "Graphic Design", "Packaging", "Art Direction", "Hospitality"],
@@ -1597,6 +1597,153 @@ export const projects: Project[] = [
       },
     ],
     size: "tall",
+  },
+  {
+    "slug": "momo",
+    "title": "momo",
+    "short": "A café brand concept for coffee, waffles and staying a little longer. Handwritten lettering, fine cat illustrations and powder blue bring a warm, playful character to everyday café details.",
+    "cover": "/images/momo/cards-0e0c40ad9d.webp",
+    "hero": {
+      "type": "image",
+      "src": "/images/momo/posters-ab0846a351.webp",
+      "aspectRatio": "1080 / 720",
+      "fit": "contain",
+      "alt": "Momo café poster mockups pairing a hand-drawn cat with blueberry waffles",
+      "span": "full"
+    },
+    "categories": [
+      "design"
+    ],
+    "tags": [
+      "Brand Identity",
+      "Graphic Design",
+      "Packaging",
+      "Illustration",
+      "Art Direction",
+      "Hospitality"
+    ],
+    "meta": {
+      "role": "Brand Designer & Art Director",
+      "year": "2026",
+      "team": "Personal Concept"
+    },
+    "links": [
+      {
+        "label": "Figma Board",
+        "href": "https://www.figma.com/design/huAaB48bcJ9Cf59H2i9JHS?node-id=134-2",
+        "kind": "figma"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Stay a Little",
+        "body": "momo is a self-initiated café concept built around coffee and waffles with toppings chosen on site. A handwritten wordmark and a family of quietly expressive cats give the identity a personal feel, balanced by clear typography, warm off-white and powder blue."
+      },
+      {
+        "type": "bullets",
+        "title": "Identity & Everyday Details",
+        "items": [
+          "Handwritten wordmark, M seal and fine-line cat illustrations for a flexible visual identity",
+          "Takeaway cups, business cards, napkins, receipts and stamp-inspired Waffelpost stickers",
+          "Posters combining character illustrations, small café moments and close-up waffle imagery"
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "A Little Character",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/momo/identity-f32379b482.webp",
+            "aspectRatio": "2360 / 500",
+            "fit": "contain",
+            "alt": "Momo café identity with handwritten wordmark, M seal and cats sharing waffles",
+            "span": "full"
+          },
+          {
+            "type": "image",
+            "src": "/images/momo/cards-0e0c40ad9d.webp",
+            "aspectRatio": "1080 / 720",
+            "fit": "contain",
+            "alt": "Momo blue and cream business cards presented against a café interior",
+            "span": "single"
+          },
+          {
+            "type": "image",
+            "src": "/images/momo/waffle-post-85cddecd11.webp",
+            "aspectRatio": "661 / 720",
+            "fit": "contain",
+            "alt": "Momo stamp-shaped Waffelpost illustration with a newspaper-reading cat",
+            "span": "single"
+          },
+          {
+            "type": "image",
+            "src": "/images/momo/waffle-date-9dc495879e.webp",
+            "aspectRatio": "661 / 720",
+            "fit": "contain",
+            "alt": "Momo Waffelpost stamp with two cats sharing waffles in front of an espresso machine",
+            "span": "single"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Coffee to Go",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/momo/coffee-in-hand-5f6bb24022.webp",
+            "aspectRatio": "768 / 960",
+            "fit": "contain",
+            "alt": "Momo coffee cup with handwritten logo and espresso cat held in one hand",
+            "span": "single"
+          },
+          {
+            "type": "image",
+            "src": "/images/momo/takeaway-b4d598014a.webp",
+            "aspectRatio": "768 / 960",
+            "fit": "contain",
+            "alt": "Momo takeaway coffee and a sample receipt against a blue-tiled café counter",
+            "span": "single"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Out in the City",
+        "items": [
+          {
+            "type": "image",
+            "src": "/images/momo/billboard-maple-d6fd8223c4.webp",
+            "aspectRatio": "2644 / 1974",
+            "fit": "contain",
+            "alt": "Momo street billboard with a coffee cat and butter and maple syrup waffles",
+            "span": "single"
+          },
+          {
+            "type": "image",
+            "src": "/images/momo/billboard-chocolate-e3597e3a4b.webp",
+            "aspectRatio": "2646 / 1976",
+            "fit": "contain",
+            "alt": "Momo street billboard with two cats and chocolate and hazelnut waffles",
+            "span": "single"
+          }
+        ]
+      },
+      {
+        "type": "stack",
+        "title": "Design Toolkit",
+        "items": [
+          "Figma",
+          "Visual Identity",
+          "Illustration",
+          "Print & Packaging Design",
+          "AI-assisted Imagery & Mockups"
+        ]
+      }
+    ],
+    "size": "normal"
   },
   {
     "slug": "claye",
