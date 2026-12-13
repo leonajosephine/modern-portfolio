@@ -212,1304 +212,6 @@ export const projects: Project[] = [
   
     size: "big",
   },
-  {
-    slug: "eightsquared",
-    title: "Eightsquared",
-    short:
-      "A modern responsive website for an AI company with a clean, minimal and technical visual direction.",
-    cover: "/images/e2/e2_hero.png",
-    hero: {
-      type: "image",
-      src: "/images/e2/e2_hero.png",
-      alt: "Eightsquared hero",
-    },
-    categories: ["design", "coding"],
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Responsive Design",
-      "Dark Mode",
-      "UI Design",
-    ],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      duration: "2 weeks",
-      team: "Client Project",
-    },
-    links: [
-      {
-        label: "Live Demo",
-        href: "https://eightsquared.vercel.app",
-        kind: "live",
-      },
-      // Add the correct repository link once it is ready.
-      // {
-      //   label: "GitHub Repository",
-      //   href: "https://...",
-      //   kind: "repo",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "Making AI Feel Clear, Not Cold",
-        body:
-          "The project explores how an AI company can feel innovative and technically credible without relying on an overly cold or generic visual language.",
-      },
-      {
-        type: "text",
-        title: "Goal",
-        body:
-          "Create a responsive company website that presents services, work and brand positioning through a clean, minimal and distinctly technical aesthetic.",
-      },
-      {
-        type: "bullets",
-        title: "Highlights",
-        items: [
-          "Responsive layouts for desktop, tablet and mobile",
-          "Coordinated light and dark themes",
-          "Reusable component system",
-          "Clear visual hierarchy for technical content",
-          "Brand identity and digital design direction",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["Next.js", "TypeScript", "Tailwind CSS", "Figma"],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/e2/e2_components-v2.png",
-            alt: "Component overview",
-            aspectRatio: "3 / 2",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/e2/e2_lightanddark.png",
-            alt: "Light and dark mode",
-          },
-          {
-            type: "image",
-            src: "/images/e2/e2_desktop_dark.png",
-            alt: "Desktop dark mode",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/e2/e2_responsive.png",
-            alt: "Responsive layouts",
-          },
-          {
-            type: "image",
-            src: "/images/e2/e2_brandIdentity.png",
-            alt: "Brand identity",
-          },
-          {
-            type: "image",
-            src: "/images/e2/e2_showcase.png",
-            alt: "Website showcase",
-            span: "full",
-          },
-        ],
-      },
-    ],
-    size: "tall",
-  },
-  {
-    slug: "tabak-depot",
-    title: "Tabak Depot",
-    short:
-      "Transforming a decades-old tobacco retailer website into a modern editorial experience — combining premium visual storytelling, responsive development and a custom server-side contact flow.",
-    cover: "/images/tabakDepot/hero.png",
-    hero: {
-      type: "image",
-      src: "/images/tabakDepot/hero.png",
-      alt: "Tabak Depot website redesign",
-    },
-    categories: ["design", "coding"],
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "UI / UX Design",
-      "Art Direction",
-      "API Routes",
-      "Email Integration",
-      "Responsive Design",
-    ],
-    meta: {
-      role: "UI Designer & Full-Stack Web Developer",
-      year: "2026",
-      team: "Client Project",
-    },
-    links: [
-      {
-        label: "Live Website",
-        href: "https://tabak-depot-minden.de",
-        kind: "live",
-      },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "A New Chapter for an Established Business",
-        body:
-          "Tabak Depot is a family-run retailer with three locations in Minden, established in 1978. I redesigned its roughly twenty-year-old website to reflect the business and help customers plan a visit.",
-      },
-      {
-        type: "text",
-        title: "An Editorial Approach to Retail",
-        body:
-          "Warm colours, expressive typography and atmospheric photography bring its whiskies, cigars and personal service into focus. Editorial layouts and subtle motion give the site a more considered feel.",
-      },
-      {
-        type: "text",
-        title: "More Than a Visual Redesign",
-        body:
-          "A custom contact form handles enquiries and email delivery on the server, alongside practical information for all three stores.",
-      },
-      {
-        type: "metrics",
-        title: "My Contribution",
-        items: [
-          {
-            label: "Art Direction & UI Design",
-            value:
-              "Visual direction, editorial layouts and responsive interface design.",
-          },
-          {
-            label: "Frontend Development",
-            value:
-              "Reusable Next.js components and subtle scroll interactions.",
-          },
-          {
-            label: "Server-Side Integration",
-            value:
-              "Contact form processing and server-side email delivery.",
-          },
-          {
-            label: "Content & User Experience",
-            value:
-              "Brand story, curated products, services and store information.",
-          },
-        ],
-      },
-      {
-        type: "bullets",
-        title: "Project Highlights",
-        items: [
-          "Responsive layouts for desktop, tablet and mobile",
-          "Dedicated sections for products, experiences and premium services",
-          "Visitor information for three stores and a direct enquiry flow",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: [
-          "Next.js",
-          "React",
-          "TypeScript",
-          "Tailwind CSS",
-          "API Routes",
-          "Email Integration",
-          "Environment Variables",
-          "GitHub",
-          "Vercel",
-        ],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/tabakDepot/laptop-live.webp",
-            alt: "Tabak Depot homepage displayed on a laptop in a design studio",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/whiskey.png",
-            alt: "Tabak Depot homepage and hero design",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/break.png",
-            alt: "Editorial introduction and brand storytelling",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/erlebnis.png",
-            alt: "Premium cigar experience section",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/premium.png",
-            alt: "Private premium service presentation",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/sortiment.png",
-            alt: "Store locations and visitor information",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/responsive-live.webp",
-            alt: "Tabak Depot's live website presented on laptop and mobile",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-          {
-            type: "image",
-            src: "/images/tabakDepot/overview-live.webp",
-            alt: "Angled overview of Tabak Depot's homepage, story, assortment and location sections",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-        ],
-      },
-    ],
-    size: "normal",
-  },
-  {
-    slug: "offgrid",
-    title: "Offgrid",
-    short:
-      "A travel concept for slowing down: immersive landscapes, a curated collection of places and a visual identity built around the feeling of getting away.",
-    cover: "/images/offgrid/macbook-hero.png",
-    coverUnoptimized: true,
-    hero: {
-      type: "image",
-      src: "/images/offgrid/macbook-hero.png",
-      alt: "Offgrid’s navigation and alpine homepage hero displayed on a MacBook",
-      aspectRatio: "4 / 3",
-      fit: "contain",
-      unoptimized: true,
-    },
-    categories: ["design", "coding"],
-    tags: ["Travel", "Art Direction", "UI / UX", "React", "Vite"],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Personal Concept",
-    },
-    blocks: [
-      {
-        type: "text",
-        title: "Less Signal, More Somewhere",
-        body:
-          "Offgrid explores a slower way to discover places. Layered landscape imagery, oversized type and a restrained green palette give this independent travel concept a sense of space and calm.",
-      },
-      {
-        type: "bullets",
-        title: "Design & Experience",
-        items: [
-          "Layered hero with editable typography behind the mountains",
-          "Filter places by region, trip length and landscape",
-          "Destination details, illustrative itineraries and a browser-local saved collection",
-          "Responsive layouts and an editorial travel journal",
-        ],
-      },
-      {
-        type: "text",
-        title: "Project Scope",
-        body:
-          "Designed and built as a portfolio prototype, with illustrative destinations and imagery. It does not offer bookings or live availability.",
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["React", "Vite", "CSS", "Local Storage", "AI Imagery"],
-      },
-      {
-        type: "gallery",
-        title: "Full Website",
-        items: [
-          {
-            type: "image",
-            src: "/images/offgrid/full-page.png",
-            alt: "Full Offgrid website: alpine hero, destination collection, journal and footer",
-            span: "full",
-            aspectRatio: "2772 / 7936",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-    ],
-    size: "big",
-  },
-  {
-    slug: "merle-and-lasse",
-    title: "Wedding Website",
-    short:
-      "When one of your best friends asks you to do their wedding website - of course the answer is yes! This was the perfect opportunity to create something special for the two of them.",
-    cover: "/images/m&l/invitations.jpg",
-    hero: {
-      type: "video",
-      src: "/images/m&l/letterOpening.mov", //vid
-      poster: "/images/m&l/letter1.png",
-    },
-    categories: ["design", "coding"],
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "next-intl",
-      "Responsive Design",
-      "UI Design",
-    ],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Solo",
-    },
-    links: [
-      // Add the live website or repository when it is ready to be public.
-      // {
-      //   label: "Live Website",
-      //   href: "https://...",
-      //   kind: "live",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "More Personal Than a Printed Invitation",
-        body:
-          "The goal was to create more than a practical information page. The website should feel like an extension of the wedding itself — warm, elegant and personal, while still helping guests find every important detail quickly.",
-      },
-      {
-        type: "text",
-        title: "A digital invitation",
-        body:
-          "The multilingual website combines the couple's story, schedule, gallery, location details, accommodation information, FAQs and an RSVP flow in one responsive experience.",
-      },
-      {
-        type: "bullets",
-        title: "Highlights",
-        items: [
-          "Custom visual language based on the wedding stationery",
-          "Responsive guest experience for mobile and desktop",
-          "Multilingual content in German, English and Danish",
-          "Structured schedule, travel and accommodation information",
-          "Digital RSVP experience",
-          "Custom illustrations, ornaments and typography",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: [
-          "Next.js",
-          "TypeScript",
-          "Tailwind CSS",
-          "next-intl",
-          "Figma",
-        ],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/m&l/letter2.png",
-            alt: "Wedding website homepage",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/letterDetail.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/stage.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/timetable.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/rsvp.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/countdown.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/dresscode.png",
-            alt: "Wedding invitation and visual identity",
-          },
-          {
-            type: "image",
-            src: "/images/m&l/footer.png",
-            alt: "Wedding invitation and visual identity",
-          },
-        ],
-      },
-    ],
-    size: "normal",
-  },
-  {
-    slug: "reading-list-app",
-    title: "Reading App",
-    short:
-      "Inspired by my love for fantasy books - I designed the reading app I would love to have myself: Part digital bookshelf, part reading journal and themes to choose from.",
-    cover: "/images/readingList/dark-candlelight.png",
-    coverUnoptimized: true,
-    hero: {
-      type: "image",
-      src: "/images/readingList/cover-live.png",
-      alt: "Lunara dark mode on iPhone beside books and a candle",
-      aspectRatio: "4 / 3",
-      fit: "contain",
-      unoptimized: true,
-    },
-    categories: ["design", "coding"],
-    tags: [
-      "React Native",
-      "Expo",
-      "TypeScript",
-      "Supabase",
-      "Google Books API",
-      "Mobile UX",
-    ],
-    meta: {
-      role: "Product Designer & App Developer",
-      year: "2026",
-      team: "Solo",
-    },
-    links: [
-      // Add live, app store or repository links once they are ready.
-      // {
-      //   label: "GitHub Repository",
-      //   href: "https://...",
-      //   kind: "repo",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "A Reading App That Feels Like Yours",
-        body:
-          "Since I love books, I wanted to create a reading app that felt less like a database and more like a personal reading space — somewhere to collect stories, track progress and organize the books that matter to you.",
-      },
-      {
-        type: "text",
-        title: "Overview",
-        body:
-          "A personal bookshelf, reading journal and space to connect — with detailed tracking and sharing features organised around a calm, customisable reading experience.",
-      },
-      {
-        type: "bullets",
-        title: "Make It Yours",
-        items: [
-          "Nine visual themes, each with an optional illustrated header",
-          "A welcome message and guided introduction to help you settle in",
-        ],
-      },
-      {
-        type: "bullets",
-        title: "Follow Your Reading Journey",
-        items: [
-          "Reading rings, a yearly reading goal and progress for every book you’re currently reading",
-          "A reading-year recap with your finished books, longest read and most-read genre",
-        ],
-      },
-      {
-        type: "bullets",
-        title: "Build Your Bookshelf",
-        items: [
-          "Your whole library at a glance, with TBR, Reading and Done statuses",
-          "Custom lists with cover previews, list or grid views, sorting and search — easy to rename or delete",
-          "Find books in your own library or discover new titles through book search",
-        ],
-      },
-      {
-        type: "bullets",
-        title: "Reflect, Share & Connect",
-        items: [
-          "Book detail pages with quotes, personal notes, star ratings and ratings for qualities such as romance and humour",
-          "Share lists as text or Pinterest-style cover collages; share individual books with your quotes, notes and ratings",
-          "Add friends, discover books you have in common and see who is reading or has finished a book",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: [
-          "React Native",
-          "Expo",
-          "TypeScript",
-          "Supabase",
-          "Google Books API",
-          "iOS",
-          "Android",
-        ],
-      },
-      {
-        type: "gallery",
-        title: "Selected Screens",
-        items: [
-          {
-            type: "image",
-            src: "/images/readingList/light-dark-reading.png",
-            alt: "Lunara light and dark modes side by side in a candlelit reading nook",
-            span: "single",
-            aspectRatio: "3 / 2",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/readingList/home-quiet.png",
-            alt: "Dragon’s Keep home screen with reading goal and current book",
-            span: "single",
-            aspectRatio: "4 / 3",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/readingList/features-live.png",
-            alt: "Reading lists on iPad and iPhone alongside the book detail screen",
-            span: "full",
-            aspectRatio: "4 / 3",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/readingList/court-quiet.png",
-            alt: "Book Court home screen in a moonlit reading setting",
-            span: "single",
-            aspectRatio: "4 / 3",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-      {
-        type: "gallery",
-        title: "Themes & Collections",
-        items: [
-          {
-            type: "image",
-            src: "/images/readingList/themes-five-overview.png",
-            alt: "Light, Dark, Dragon’s Keep, Rose Petals and Midnight Archives themes",
-            span: "full",
-            aspectRatio: "2067 / 761",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/readingList/themes-four-overview.png",
-            alt: "Book Court, Frosted Reverie, Calming Matcha and Earthy Terracotta themes",
-            span: "full",
-            aspectRatio: "2 / 1",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/readingList/collections-share-overview.png",
-            alt: "Reading lists, Fantasy Fav‘s details and its shareable book-cover image",
-            span: "full",
-            aspectRatio: "3 / 2",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-    ],
-    size: "big",
-  },
-  /*
-  {
-    slug: "lunara",
-    title: "Lunara",
-    short:
-      "An editorial skincare concept focused on premium product presentation and calm visual storytelling.",
-    cover: "/images/lunara/lunara_title.png",
-    hero: {
-      type: "image",
-      src: "/images/lunara/lunara_hero.png",
-      alt: "Lunara skincare hero",
-    },
-    categories: ["design", "coding"],
-    tags: [
-      "Brand Design",
-      "UI Design",
-      "React",
-      "TypeScript",
-      "Responsive Design",
-      "Editorial",
-    ],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2025",
-      duration: "1 week",
-      team: "Solo",
-    },
-    links: [
-      // Add the real links once they are ready.
-      // {
-      //   label: "Figma",
-      //   href: "https://...",
-      //   kind: "figma",
-      // },
-      // {
-      //   label: "GitHub Repository",
-      //   href: "https://...",
-      //   kind: "repo",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "Skincare, Told Like an Editorial",
-        body:
-          "Lunara explores how a skincare brand can feel informative, calm and premium without becoming overly clinical or decorative.",
-      },
-      {
-        type: "text",
-        title: "Concept",
-        body:
-          "A minimal editorial layout centered on typography, spacing and strong product storytelling.",
-      },
-      {
-        type: "metrics",
-        title: "Design Focus",
-        items: [
-          {
-            label: "Visual Tone",
-            value: "Premium, calm and editorial",
-          },
-          {
-            label: "Structure",
-            value: "Reusable component-based sections",
-          },
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["React", "TypeScript", "Tailwind CSS", "Figma"],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/lunara/lunara_mobile1.png",
-            alt: "Lunara mobile experience",
-          },
-          {
-            type: "image",
-            src: "/images/lunara/lunara_packages.png",
-            alt: "Lunara product packaging",
-          },
-          {
-            type: "image",
-            src: "/images/lunara/lunara_single.png",
-            alt: "Lunara single product view",
-          },
-          {
-            type: "image",
-            src: "/images/lunara-overview.png",
-            alt: "Lunara website overview",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/lunara-divider.png",
-            alt: "Lunara editorial divider",
-          },
-          {
-            type: "image",
-            src: "/images/lunara-teaser.png",
-            alt: "Lunara campaign teaser",
-          },
-          {
-            type: "image",
-            src: "/images/lunara/lunara_magazine.png",
-            alt: "Lunara magazine-inspired layout",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/lunara/lunara_brandIdentity.png",
-            alt: "Lunara brand identity",
-          },
-        ],
-      },
-    ],
-    size: "tall",
-  },
-  */
-  {
-    slug: "netflix-rebuild",
-    title: "Netflix Rebuild",
-    short:
-      "A Netflix-inspired browsing experience with responsive discovery, trailers, search and a personal watchlist. This was my way of studying one of the most polished streaming experiences—and understanding the tiny interaction details behind it.",
-    cover: "/images/netflix.jpg",
-    hero: {
-      type: "image",
-      src: "/images/netflix/netflix-responsive-v2.png",
-      alt: "Netflix-inspired responsive interface",
-      fit: "contain",
-      unoptimized: true,
-    },
-    categories: ["coding"],
-    tags: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Framer Motion",
-      "TMDB API",
-      "Responsive Design",
-    ],
-    meta: {
-      role: "Frontend Developer",
-      year: "2026",
-      duration: "2 weeks",
-      team: "Solo",
-    },
-    links: [
-      {
-        label: "GitHub Repository",
-        href: "https://github.com/leonajosephine/netflix-inspired",
-        kind: "repo",
-      },
-      // Add the live URL once the project is deployed.
-      // {
-      //   label: "Live Demo",
-      //   href: "https://...",
-      //   kind: "live",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "Rebuilding a Familiar Experience",
-        body:
-          "This project started as a frontend challenge: recreate the feeling of a familiar streaming platform while focusing on responsive behavior, interaction details and dynamic movie data.",
-      },
-      {
-        type: "text",
-        title: "Goal",
-        body:
-          "Build a Netflix-inspired browsing experience with modern transitions, responsive navigation and dynamic content from the TMDB API.",
-      },
-      {
-        type: "bullets",
-        title: "Highlights",
-        items: [
-          "Trailer modal powered by the TMDB API",
-          "Responsive search experience and results grid",
-          "Personal watchlist stored in localStorage",
-          "Keyboard-friendly interactions",
-          "Reusable movie rows and detail views",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech Stack",
-        items: [
-          "Next.js",
-          "React",
-          "TypeScript",
-          "Framer Motion",
-          "TMDB API",
-        ],
-      },
-      {
-        type: "gallery",
-        title: "Screens & Interactions",
-        items: [
-          {
-            type: "video",
-            src: "/media/netflix-video.mp4",
-            poster: "/images/netflix.jpg",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/netflix/netflix-main-v2.png",
-            alt: "Responsive website mockup",
-            span: "full",
-            aspectRatio: "3 / 2",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/netflix_overview.png",
-            alt: "Homepage",
-          },
-          {
-            type: "image",
-            src: "/images/netflix_movierow_trends.png",
-            alt: "Trending movie row",
-          },
-          {
-            type: "image",
-            src: "/images/netflix_moviemodal.png",
-            alt: "Movie detail modal",
-            span: "full",
-          },
-        ],
-      },
-    ],
-    size: "tall",
-  },
-  {
-    slug: "atlumen",
-    title: "Atlumen",
-
-    short:
-      "Building Atlumen meant shaping the brand from the ground up — from visual identity and art direction to a responsive digital experience for an AI tool built for expert workflows.",
-
-    cover: "/images/atlumen/cover.png",
-
-    hero: {
-      type: "image",
-      src: "/images/atlumen/responsive-live.webp",
-      alt: "Atlumen's live website on desktop, laptop and mobile, showing frames from the video hero",
-      fit: "contain",
-    },
-
-    categories: ["design", "coding"],
-
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Branding",
-      "Art Direction",
-      "UI / UX",
-      "AI",
-    ],
-
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Client Project",
-    },
-
-    links: [
-      { label: "Live Website", href: "https://atlumen.ai", kind: "live" },
-    ],
-
-    blocks: [
-      {
-        type: "text",
-        title: "From Blank Canvas to Brand",
-        body:
-          "I shaped Atlumen’s visual identity, art direction and responsive website from the ground up, creating a consistent presence for an AI product.",
-      },
-
-      {
-        type: "text",
-        title: "Designed Around the Product",
-        body:
-          "The website introduces complex expert workflows through clear messaging, product-focused sections and a distinct visual identity.",
-      },
-
-      {
-        type: "metrics",
-        title: "My Contribution",
-        items: [
-          {
-            label: "Branding & Art Direction",
-            value:
-              "Visual identity, creative direction and brand imagery.",
-          },
-          {
-            label: "UX / UI Design",
-            value:
-              "Responsive layouts that make the product easy to understand.",
-          },
-          {
-            label: "Frontend Development",
-            value:
-              "Reusable frontend components for the complete website.",
-          },
-        ],
-      },
-
-      {
-        type: "bullets",
-        title: "Highlights",
-        items: [
-          "Video-led hero and coordinated brand imagery",
-          "Clear sections for features, security and use cases",
-          "Consistent experience across desktop, tablet and mobile",
-        ],
-      },
-
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: [
-          "Next.js",
-          "TypeScript",
-          "Tailwind CSS",
-          "Figma",
-          "AI",
-        ],
-      },
-
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/atlumen/laptop-live.webp",
-            alt: "Atlumen on a laptop with a frame from the live video hero",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-          {
-            type: "image",
-            src: "/images/atlumen/overview-live.webp",
-            alt: "Angled overview of Atlumen's live hero, functions, security and use-case sections",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-          {
-            type: "image",
-            src: "/images/atlumen/working-live.webp",
-            alt: "Working at a laptop displaying Atlumen's live website",
-            span: "full",
-            aspectRatio: "4 / 3",
-          },
-          {
-            type: "image",
-            src: "/images/atlumen/atlumenBrand.png",
-            alt: "Atlumen brand board with logo system, colors, typography and UI elements",
-            span: "full",
-            aspectRatio: "1129 / 1849",
-            fit: "contain",
-          },
-        ],
-      },
-    ],
-
-    size: "wide",
-  },
-  {
-    slug: "apple-vision-pro",
-    title: "Apple Vision Pro Interior App",
-    short:
-      "Exploring the future of spatial computing with immersive interactions, 3D content, and native visionOS development.",
-    cover: "/images/avp/pink.webp",
-    hero: {
-      type: "image",
-      src: "/images/avp/vision3.png",
-      alt: "Apple Vision Pro spatial experience",
-    },
-    categories: ["3d", "design", "coding"],
-    tags: [
-      "visionOS",
-      "Swift",
-      "SwiftUI",
-      "RealityKit",
-      "Spatial Design",
-      "3D",
-    ],
-    meta: {
-      role: "Creative Developer",
-      year: "2024",
-      team: "Team Project",
-    },
-    links: [
-      // Add a video, case study or repository if it can be shared publicly.
-      // {
-      //   label: "Project Video",
-      //   href: "https://...",
-      //   kind: "video",
-      // },
-    ],
-    blocks: [
-      {
-        type: "text",
-        title: "Designing Beyond the Screen",
-        body:
-          "This project was an exciting opportunity to explore what happens when interfaces break free from the limits of a flat screen. With the Apple Vision Pro, I dove into the world of spatial computing, where depth, scale, and immersion redefine how we interact with digital content. The goal was to create experiences that feel intuitive, engaging, and completely natural in a 3D environment.",
-      },
-      {
-        type: "text",
-        title: "Overview",
-        body:
-          "The project combined SwiftUI for native visionOS interfaces with RealityKit to bring 3D elements to life. It was all about experimenting with spatial layouts, immersive interactions, and blending familiar UI principles with the exciting possibilities of a spatial environment.",
-      },
-      {
-        type: "bullets",
-        title: "Focus Areas",
-        items: [
-          "Developing native visionOS interfaces with SwiftUI",
-          "Creating spatial layouts and interaction patterns",
-          "Integrating 3D content with RealityKit",
-          "Experimenting with depth, scale, and immersion",
-          "Adapting familiar UI principles to a spatial environment",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech Stack",
-        items: ["Swift", "SwiftUI", "RealityKit", "visionOS", "Xcode"],
-      },
-      {
-        type: "gallery",
-        title: "Project Preview",
-        items: [
-          {
-            type: "video",
-            src: "/images/avp/newInterior.mp4", 
-            poster: "/images/avp/pink.webp",
-            span: "full",
-          },
-          {
-            type: "image",
-            src: "/images/avp/object.png",
-            alt: "Spatial interface example",
-          },
-          {
-            type: "image",
-            src: "/images/avp/person.jpg",
-            alt: "Spatial interface example",
-          },
-          {
-            type: "image",
-            src: "/images/avp/sensors.jpg",
-            alt: "Immersive spatial experience",
-          },
-        ],
-      },
-    ],
-    size: "wide",
-  },
-  {
-    slug: "noch-ein-glas",
-    title: "Noch ein Glas",
-    short:
-      "A fictional wine bar brought to life through expressive typography, handwritten details and warm photography — a hospitality concept made to feel like an evening among friends.",
-    cover: "/images/noch-ein-glas/table-overhead.webp",
-    hero: {
-      type: "image",
-      src: "/images/noch-ein-glas/table-overhead.webp",
-      alt: "Overhead view of small plates and drinks on a candlelit wine bar table",
-      aspectRatio: "1576 / 998",
-    },
-    categories: ["design", "coding"],
-    tags: ["Hospitality", "Brand Design", "Art Direction", "Next.js", "TypeScript"],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Personal Concept",
-    },
-    blocks: [
-      {
-        type: "text",
-        title: "Just One More Glass",
-        body:
-          "A wine bar concept built around the warmth of a shared table. Paper tones, bold serif typography, handwritten notes and cinematic imagery create a relaxed, personal identity.",
-      },
-      {
-        type: "bullets",
-        title: "Design & Experience",
-        items: [
-          "Responsive editorial layouts for desktop, tablet and mobile",
-          "Food and drinks menu with ingredient descriptions and hand-drawn details",
-          "Interactive reservation demo with date validation",
-          "Keyboard-accessible dialogs and locally hosted typography",
-        ],
-      },
-      {
-        type: "text",
-        title: "Project Scope",
-        body:
-          "A fictional venue with sample menus, prices and opening hours. Reservations are simulated locally; no booking is sent or stored. Photography and illustrations were created with AI.",
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["Next.js", "React", "TypeScript", "CSS", "AI Imagery"],
-      },
-      {
-        type: "gallery",
-        title: "Full Website",
-        items: [
-          {
-            type: "image",
-            src: "/images/noch-ein-glas/full-page.png",
-            alt: "Full Noch ein Glas website: brand introduction, wine bar atmosphere, small plates and contact details",
-            span: "full",
-            aspectRatio: "2772 / 7342",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-    ],
-    size: "normal",
-  },
-
-  {
-    slug: "nelia-skincare",
-    title: "Nelia Skincare",
-    short:
-      "A nature-inspired skincare shop concept with amber packaging, expressive serif typography and an editorial colour study.",
-    cover: "/images/nelia-skincare/dew-collection.png",
-    hero: {
-      type: "image",
-      src: "/images/nelia-skincare/dew-collection.png",
-      alt: "Nelia Dew Serum, Dew Cream and Face Mist in amber glass with water droplets",
-      aspectRatio: "3 / 2",
-      unoptimized: true,
-    },
-    categories: ["design", "coding"],
-    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Personal Concept",
-    },
-    blocks: [
-      {
-        type: "bullets",
-        title: "Design & Experience",
-        items: [
-          "Amber packaging, shoreline photography and a scroll-led study of four fruit colours",
-          "Responsive product collection with product details, a shopping bag and demo checkout",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/nelia-skincare/feel-the-moisture.jpg",
-            alt: "Nelia’s Feel the moisture section over misted glass",
-            span: "full",
-            aspectRatio: "1280 / 563",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/nelia-skincare/shore-gallery.jpg",
-            alt: "Nelia’s black-and-white shoreline gallery with four photographs",
-            span: "full",
-            aspectRatio: "1280 / 1373",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/nelia-skincare/liquid-contact.jpg",
-            alt: "Nelia’s Let’s stay close contact section over green and cherry liquid folds",
-            span: "full",
-            aspectRatio: "1280 / 410",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-    ],
-    size: "big",
-  },
-  {
-    slug: "sova-skincare",
-    title: "Sova Skincare",
-    short:
-      "An alpine skincare and makeup shop concept pairing winter campaign photography with a build-your-own set of everyday essentials.",
-    cover: "/images/sova-skincare/pocket-edit.webp",
-    hero: {
-      type: "image",
-      src: "/images/sova-skincare/macbook-hero.png",
-      alt: "Sova’s alpine homepage on a MacBook in cool winter light",
-      fit: "contain",
-      unoptimized: true,
-    },
-    categories: ["design", "coding"],
-    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
-    meta: {
-      role: "UI Designer & Frontend Developer",
-      year: "2026",
-      team: "Personal Concept",
-    },
-    blocks: [
-      {
-        type: "bullets",
-        title: "Design & Experience",
-        items: [
-          "Alpine campaign imagery and a filterable skincare and makeup collection",
-          "The Pocket Edit: choose three products, see the total and add the set to a demo shopping bag",
-        ],
-      },
-      {
-        type: "stack",
-        title: "Tech & Tools",
-        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
-      },
-      {
-        type: "gallery",
-        title: "Selected Work",
-        items: [
-          {
-            type: "image",
-            src: "/images/sova-skincare/product-overview.jpg",
-            alt: "Sova’s product overview with Lip Veil, Daily Serum and Barrier Cream",
-            span: "full",
-            aspectRatio: "1280 / 784",
-            fit: "contain",
-            unoptimized: true,
-          },
-          {
-            type: "image",
-            src: "/images/sova-skincare/winter-masthead.jpg",
-            alt: "Large SOVA wordmark above two rules and the centred Made for everyday section",
-            span: "full",
-            aspectRatio: "1280 / 773",
-            fit: "contain",
-            unoptimized: true,
-          },
-        ],
-      },
-    ],
-    size: "normal",
-  },
 
   {
     slug: "crumb",
@@ -1982,7 +684,1305 @@ export const projects: Project[] = [
         ]
       }
     ],
-    "size": "normal"
+    "size": "tall"
+  },
+  {
+    slug: "reading-list-app",
+    title: "Reading App",
+    short:
+      "Inspired by my love for fantasy books - I designed the reading app I would love to have myself: Part digital bookshelf, part reading journal and themes to choose from.",
+    cover: "/images/readingList/dark-candlelight.png",
+    coverUnoptimized: true,
+    hero: {
+      type: "image",
+      src: "/images/readingList/cover-live.png",
+      alt: "Lunara dark mode on iPhone beside books and a candle",
+      aspectRatio: "4 / 3",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Supabase",
+      "Google Books API",
+      "Mobile UX",
+    ],
+    meta: {
+      role: "Product Designer & App Developer",
+      year: "2026",
+      team: "Solo",
+    },
+    links: [
+      // Add live, app store or repository links once they are ready.
+      // {
+      //   label: "GitHub Repository",
+      //   href: "https://...",
+      //   kind: "repo",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "A Reading App That Feels Like Yours",
+        body:
+          "Since I love books, I wanted to create a reading app that felt less like a database and more like a personal reading space — somewhere to collect stories, track progress and organize the books that matter to you.",
+      },
+      {
+        type: "text",
+        title: "Overview",
+        body:
+          "A personal bookshelf, reading journal and space to connect — with detailed tracking and sharing features organised around a calm, customisable reading experience.",
+      },
+      {
+        type: "bullets",
+        title: "Make It Yours",
+        items: [
+          "Nine visual themes, each with an optional illustrated header",
+          "A welcome message and guided introduction to help you settle in",
+        ],
+      },
+      {
+        type: "bullets",
+        title: "Follow Your Reading Journey",
+        items: [
+          "Reading rings, a yearly reading goal and progress for every book you’re currently reading",
+          "A reading-year recap with your finished books, longest read and most-read genre",
+        ],
+      },
+      {
+        type: "bullets",
+        title: "Build Your Bookshelf",
+        items: [
+          "Your whole library at a glance, with TBR, Reading and Done statuses",
+          "Custom lists with cover previews, list or grid views, sorting and search — easy to rename or delete",
+          "Find books in your own library or discover new titles through book search",
+        ],
+      },
+      {
+        type: "bullets",
+        title: "Reflect, Share & Connect",
+        items: [
+          "Book detail pages with quotes, personal notes, star ratings and ratings for qualities such as romance and humour",
+          "Share lists as text or Pinterest-style cover collages; share individual books with your quotes, notes and ratings",
+          "Add friends, discover books you have in common and see who is reading or has finished a book",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "Supabase",
+          "Google Books API",
+          "iOS",
+          "Android",
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Selected Screens",
+        items: [
+          {
+            type: "image",
+            src: "/images/readingList/light-dark-reading.png",
+            alt: "Lunara light and dark modes side by side in a candlelit reading nook",
+            span: "single",
+            aspectRatio: "3 / 2",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/readingList/home-quiet.png",
+            alt: "Dragon’s Keep home screen with reading goal and current book",
+            span: "single",
+            aspectRatio: "4 / 3",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/readingList/features-live.png",
+            alt: "Reading lists on iPad and iPhone alongside the book detail screen",
+            span: "full",
+            aspectRatio: "4 / 3",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/readingList/court-quiet.png",
+            alt: "Book Court home screen in a moonlit reading setting",
+            span: "single",
+            aspectRatio: "4 / 3",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Themes & Collections",
+        items: [
+          {
+            type: "image",
+            src: "/images/readingList/themes-five-overview.png",
+            alt: "Light, Dark, Dragon’s Keep, Rose Petals and Midnight Archives themes",
+            span: "full",
+            aspectRatio: "2067 / 761",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/readingList/themes-four-overview.png",
+            alt: "Book Court, Frosted Reverie, Calming Matcha and Earthy Terracotta themes",
+            span: "full",
+            aspectRatio: "2 / 1",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/readingList/collections-share-overview.png",
+            alt: "Reading lists, Fantasy Fav‘s details and its shareable book-cover image",
+            span: "full",
+            aspectRatio: "3 / 2",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "big",
+  },
+  {
+    slug: "offgrid",
+    title: "Offgrid",
+    short:
+      "A travel concept for slowing down: immersive landscapes, a curated collection of places and a visual identity built around the feeling of getting away.",
+    cover: "/images/offgrid/macbook-hero.png",
+    coverUnoptimized: true,
+    hero: {
+      type: "image",
+      src: "/images/offgrid/macbook-hero.png",
+      alt: "Offgrid’s navigation and alpine homepage hero displayed on a MacBook",
+      aspectRatio: "4 / 3",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: ["Travel", "Art Direction", "UI / UX", "React", "Vite"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "text",
+        title: "Less Signal, More Somewhere",
+        body:
+          "Offgrid explores a slower way to discover places. Layered landscape imagery, oversized type and a restrained green palette give this independent travel concept a sense of space and calm.",
+      },
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Layered hero with editable typography behind the mountains",
+          "Filter places by region, trip length and landscape",
+          "Destination details, illustrative itineraries and a browser-local saved collection",
+          "Responsive layouts and an editorial travel journal",
+        ],
+      },
+      {
+        type: "text",
+        title: "Project Scope",
+        body:
+          "Designed and built as a portfolio prototype, with illustrative destinations and imagery. It does not offer bookings or live availability.",
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "Vite", "CSS", "Local Storage", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Full Website",
+        items: [
+          {
+            type: "image",
+            src: "/images/offgrid/full-page.png",
+            alt: "Full Offgrid website: alpine hero, destination collection, journal and footer",
+            span: "full",
+            aspectRatio: "2772 / 7936",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "big",
+  },
+  {
+    slug: "atlumen",
+    title: "Atlumen",
+
+    short:
+      "Building Atlumen meant shaping the brand from the ground up — from visual identity and art direction to a responsive digital experience for an AI tool built for expert workflows.",
+
+    cover: "/images/atlumen/cover.png",
+
+    hero: {
+      type: "image",
+      src: "/images/atlumen/responsive-live.webp",
+      alt: "Atlumen's live website on desktop, laptop and mobile, showing frames from the video hero",
+      fit: "contain",
+    },
+
+    categories: ["design", "coding"],
+
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Branding",
+      "Art Direction",
+      "UI / UX",
+      "AI",
+    ],
+
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Client Project",
+    },
+
+    links: [
+      { label: "Live Website", href: "https://atlumen.ai", kind: "live" },
+    ],
+
+    blocks: [
+      {
+        type: "text",
+        title: "From Blank Canvas to Brand",
+        body:
+          "I shaped Atlumen’s visual identity, art direction and responsive website from the ground up, creating a consistent presence for an AI product.",
+      },
+
+      {
+        type: "text",
+        title: "Designed Around the Product",
+        body:
+          "The website introduces complex expert workflows through clear messaging, product-focused sections and a distinct visual identity.",
+      },
+
+      {
+        type: "metrics",
+        title: "My Contribution",
+        items: [
+          {
+            label: "Branding & Art Direction",
+            value:
+              "Visual identity, creative direction and brand imagery.",
+          },
+          {
+            label: "UX / UI Design",
+            value:
+              "Responsive layouts that make the product easy to understand.",
+          },
+          {
+            label: "Frontend Development",
+            value:
+              "Reusable frontend components for the complete website.",
+          },
+        ],
+      },
+
+      {
+        type: "bullets",
+        title: "Highlights",
+        items: [
+          "Video-led hero and coordinated brand imagery",
+          "Clear sections for features, security and use cases",
+          "Consistent experience across desktop, tablet and mobile",
+        ],
+      },
+
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Figma",
+          "AI",
+        ],
+      },
+
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/atlumen/laptop-live.webp",
+            alt: "Atlumen on a laptop with a frame from the live video hero",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+          {
+            type: "image",
+            src: "/images/atlumen/overview-live.webp",
+            alt: "Angled overview of Atlumen's live hero, functions, security and use-case sections",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+          {
+            type: "image",
+            src: "/images/atlumen/working-live.webp",
+            alt: "Working at a laptop displaying Atlumen's live website",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+          {
+            type: "image",
+            src: "/images/atlumen/atlumenBrand.png",
+            alt: "Atlumen brand board with logo system, colors, typography and UI elements",
+            span: "full",
+            aspectRatio: "1129 / 1849",
+            fit: "contain",
+          },
+        ],
+      },
+    ],
+
+    size: "wide",
+  },
+  {
+    slug: "eightsquared",
+    title: "Eightsquared",
+    short:
+      "A modern responsive website for an AI company with a clean, minimal and technical visual direction.",
+    cover: "/images/e2/e2_hero.png",
+    hero: {
+      type: "image",
+      src: "/images/e2/e2_hero.png",
+      alt: "Eightsquared hero",
+    },
+    categories: ["design", "coding"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Responsive Design",
+      "Dark Mode",
+      "UI Design",
+    ],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      duration: "2 weeks",
+      team: "Client Project",
+    },
+    links: [
+      {
+        label: "Live Demo",
+        href: "https://eightsquared.vercel.app",
+        kind: "live",
+      },
+      // Add the correct repository link once it is ready.
+      // {
+      //   label: "GitHub Repository",
+      //   href: "https://...",
+      //   kind: "repo",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "Making AI Feel Clear, Not Cold",
+        body:
+          "The project explores how an AI company can feel innovative and technically credible without relying on an overly cold or generic visual language.",
+      },
+      {
+        type: "text",
+        title: "Goal",
+        body:
+          "Create a responsive company website that presents services, work and brand positioning through a clean, minimal and distinctly technical aesthetic.",
+      },
+      {
+        type: "bullets",
+        title: "Highlights",
+        items: [
+          "Responsive layouts for desktop, tablet and mobile",
+          "Coordinated light and dark themes",
+          "Reusable component system",
+          "Clear visual hierarchy for technical content",
+          "Brand identity and digital design direction",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["Next.js", "TypeScript", "Tailwind CSS", "Figma"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/e2/e2_components-v2.png",
+            alt: "Component overview",
+            aspectRatio: "3 / 2",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/e2/e2_lightanddark.png",
+            alt: "Light and dark mode",
+          },
+          {
+            type: "image",
+            src: "/images/e2/e2_desktop_dark.png",
+            alt: "Desktop dark mode",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/e2/e2_responsive.png",
+            alt: "Responsive layouts",
+          },
+          {
+            type: "image",
+            src: "/images/e2/e2_brandIdentity.png",
+            alt: "Brand identity",
+          },
+          {
+            type: "image",
+            src: "/images/e2/e2_showcase.png",
+            alt: "Website showcase",
+            span: "full",
+          },
+        ],
+      },
+    ],
+    size: "tall",
+  },
+  {
+    slug: "tabak-depot",
+    title: "Tabak Depot",
+    short:
+      "Transforming a decades-old tobacco retailer website into a modern editorial experience — combining premium visual storytelling, responsive development and a custom server-side contact flow.",
+    cover: "/images/tabakDepot/hero.png",
+    hero: {
+      type: "image",
+      src: "/images/tabakDepot/hero.png",
+      alt: "Tabak Depot website redesign",
+    },
+    categories: ["design", "coding"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "UI / UX Design",
+      "Art Direction",
+      "API Routes",
+      "Email Integration",
+      "Responsive Design",
+    ],
+    meta: {
+      role: "UI Designer & Full-Stack Web Developer",
+      year: "2026",
+      team: "Client Project",
+    },
+    links: [
+      {
+        label: "Live Website",
+        href: "https://tabak-depot-minden.de",
+        kind: "live",
+      },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "A New Chapter for an Established Business",
+        body:
+          "Tabak Depot is a family-run retailer with three locations in Minden, established in 1978. I redesigned its roughly twenty-year-old website to reflect the business and help customers plan a visit.",
+      },
+      {
+        type: "text",
+        title: "An Editorial Approach to Retail",
+        body:
+          "Warm colours, expressive typography and atmospheric photography bring its whiskies, cigars and personal service into focus. Editorial layouts and subtle motion give the site a more considered feel.",
+      },
+      {
+        type: "text",
+        title: "More Than a Visual Redesign",
+        body:
+          "A custom contact form handles enquiries and email delivery on the server, alongside practical information for all three stores.",
+      },
+      {
+        type: "metrics",
+        title: "My Contribution",
+        items: [
+          {
+            label: "Art Direction & UI Design",
+            value:
+              "Visual direction, editorial layouts and responsive interface design.",
+          },
+          {
+            label: "Frontend Development",
+            value:
+              "Reusable Next.js components and subtle scroll interactions.",
+          },
+          {
+            label: "Server-Side Integration",
+            value:
+              "Contact form processing and server-side email delivery.",
+          },
+          {
+            label: "Content & User Experience",
+            value:
+              "Brand story, curated products, services and store information.",
+          },
+        ],
+      },
+      {
+        type: "bullets",
+        title: "Project Highlights",
+        items: [
+          "Responsive layouts for desktop, tablet and mobile",
+          "Dedicated sections for products, experiences and premium services",
+          "Visitor information for three stores and a direct enquiry flow",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "API Routes",
+          "Email Integration",
+          "Environment Variables",
+          "GitHub",
+          "Vercel",
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/tabakDepot/laptop-live.webp",
+            alt: "Tabak Depot homepage displayed on a laptop in a design studio",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/whiskey.png",
+            alt: "Tabak Depot homepage and hero design",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/break.png",
+            alt: "Editorial introduction and brand storytelling",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/erlebnis.png",
+            alt: "Premium cigar experience section",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/premium.png",
+            alt: "Private premium service presentation",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/sortiment.png",
+            alt: "Store locations and visitor information",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/responsive-live.webp",
+            alt: "Tabak Depot's live website presented on laptop and mobile",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+          {
+            type: "image",
+            src: "/images/tabakDepot/overview-live.webp",
+            alt: "Angled overview of Tabak Depot's homepage, story, assortment and location sections",
+            span: "full",
+            aspectRatio: "4 / 3",
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  {
+    slug: "merle-and-lasse",
+    title: "Wedding Website",
+    short:
+      "When one of your best friends asks you to do their wedding website - of course the answer is yes! This was the perfect opportunity to create something special for the two of them.",
+    cover: "/images/m&l/invitations.jpg",
+    hero: {
+      type: "video",
+      src: "/images/m&l/letterOpening.mov", //vid
+      poster: "/images/m&l/letter1.png",
+    },
+    categories: ["design", "coding"],
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "next-intl",
+      "Responsive Design",
+      "UI Design",
+    ],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Solo",
+    },
+    links: [
+      // Add the live website or repository when it is ready to be public.
+      // {
+      //   label: "Live Website",
+      //   href: "https://...",
+      //   kind: "live",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "More Personal Than a Printed Invitation",
+        body:
+          "The goal was to create more than a practical information page. The website should feel like an extension of the wedding itself — warm, elegant and personal, while still helping guests find every important detail quickly.",
+      },
+      {
+        type: "text",
+        title: "A digital invitation",
+        body:
+          "The multilingual website combines the couple's story, schedule, gallery, location details, accommodation information, FAQs and an RSVP flow in one responsive experience.",
+      },
+      {
+        type: "bullets",
+        title: "Highlights",
+        items: [
+          "Custom visual language based on the wedding stationery",
+          "Responsive guest experience for mobile and desktop",
+          "Multilingual content in German, English and Danish",
+          "Structured schedule, travel and accommodation information",
+          "Digital RSVP experience",
+          "Custom illustrations, ornaments and typography",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "next-intl",
+          "Figma",
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/m&l/letter2.png",
+            alt: "Wedding website homepage",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/letterDetail.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/stage.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/timetable.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/rsvp.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/countdown.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/dresscode.png",
+            alt: "Wedding invitation and visual identity",
+          },
+          {
+            type: "image",
+            src: "/images/m&l/footer.png",
+            alt: "Wedding invitation and visual identity",
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  {
+    slug: "apple-vision-pro",
+    title: "Apple Vision Pro Interior App",
+    short:
+      "Exploring the future of spatial computing with immersive interactions, 3D content, and native visionOS development.",
+    cover: "/images/avp/pink.webp",
+    hero: {
+      type: "image",
+      src: "/images/avp/vision3.png",
+      alt: "Apple Vision Pro spatial experience",
+    },
+    categories: ["3d", "design", "coding"],
+    tags: [
+      "visionOS",
+      "Swift",
+      "SwiftUI",
+      "RealityKit",
+      "Spatial Design",
+      "3D",
+    ],
+    meta: {
+      role: "Creative Developer",
+      year: "2024",
+      team: "Team Project",
+    },
+    links: [
+      // Add a video, case study or repository if it can be shared publicly.
+      // {
+      //   label: "Project Video",
+      //   href: "https://...",
+      //   kind: "video",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "Designing Beyond the Screen",
+        body:
+          "This project was an exciting opportunity to explore what happens when interfaces break free from the limits of a flat screen. With the Apple Vision Pro, I dove into the world of spatial computing, where depth, scale, and immersion redefine how we interact with digital content. The goal was to create experiences that feel intuitive, engaging, and completely natural in a 3D environment.",
+      },
+      {
+        type: "text",
+        title: "Overview",
+        body:
+          "The project combined SwiftUI for native visionOS interfaces with RealityKit to bring 3D elements to life. It was all about experimenting with spatial layouts, immersive interactions, and blending familiar UI principles with the exciting possibilities of a spatial environment.",
+      },
+      {
+        type: "bullets",
+        title: "Focus Areas",
+        items: [
+          "Developing native visionOS interfaces with SwiftUI",
+          "Creating spatial layouts and interaction patterns",
+          "Integrating 3D content with RealityKit",
+          "Experimenting with depth, scale, and immersion",
+          "Adapting familiar UI principles to a spatial environment",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech Stack",
+        items: ["Swift", "SwiftUI", "RealityKit", "visionOS", "Xcode"],
+      },
+      {
+        type: "gallery",
+        title: "Project Preview",
+        items: [
+          {
+            type: "video",
+            src: "/images/avp/newInterior.mp4",
+            poster: "/images/avp/pink.webp",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/avp/object.png",
+            alt: "Spatial interface example",
+          },
+          {
+            type: "image",
+            src: "/images/avp/person.jpg",
+            alt: "Spatial interface example",
+          },
+          {
+            type: "image",
+            src: "/images/avp/sensors.jpg",
+            alt: "Immersive spatial experience",
+          },
+        ],
+      },
+    ],
+    size: "wide",
+  },
+
+  {
+    slug: "nelia-skincare",
+    title: "Nelia Skincare",
+    short:
+      "A nature-inspired skincare shop concept with amber packaging, expressive serif typography and an editorial colour study.",
+    cover: "/images/nelia-skincare/dew-collection.png",
+    hero: {
+      type: "image",
+      src: "/images/nelia-skincare/dew-collection.png",
+      alt: "Nelia Dew Serum, Dew Cream and Face Mist in amber glass with water droplets",
+      aspectRatio: "3 / 2",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Amber packaging, shoreline photography and a scroll-led study of four fruit colours",
+          "Responsive product collection with product details, a shopping bag and demo checkout",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/nelia-skincare/feel-the-moisture.jpg",
+            alt: "Nelia’s Feel the moisture section over misted glass",
+            span: "full",
+            aspectRatio: "1280 / 563",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/nelia-skincare/shore-gallery.jpg",
+            alt: "Nelia’s black-and-white shoreline gallery with four photographs",
+            span: "full",
+            aspectRatio: "1280 / 1373",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/nelia-skincare/liquid-contact.jpg",
+            alt: "Nelia’s Let’s stay close contact section over green and cherry liquid folds",
+            span: "full",
+            aspectRatio: "1280 / 410",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  {
+    slug: "sova-skincare",
+    title: "Sova Skincare",
+    short:
+      "An alpine skincare and makeup shop concept pairing winter campaign photography with a build-your-own set of everyday essentials.",
+    cover: "/images/sova-skincare/pocket-edit.webp",
+    hero: {
+      type: "image",
+      src: "/images/sova-skincare/macbook-hero.png",
+      alt: "Sova’s alpine homepage on a MacBook in cool winter light",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["design", "coding"],
+    tags: ["Skincare", "Art Direction", "E-commerce", "React", "TypeScript"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Alpine campaign imagery and a filterable skincare and makeup collection",
+          "The Pocket Edit: choose three products, see the total and add the set to a demo shopping bag",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "TypeScript", "Vite", "CSS", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/sova-skincare/product-overview.jpg",
+            alt: "Sova’s product overview with Lip Veil, Daily Serum and Barrier Cream",
+            span: "full",
+            aspectRatio: "1280 / 784",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/sova-skincare/winter-masthead.jpg",
+            alt: "Large SOVA wordmark above two rules and the centred Made for everyday section",
+            span: "full",
+            aspectRatio: "1280 / 773",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  {
+    slug: "noch-ein-glas",
+    title: "Noch ein Glas",
+    short:
+      "A fictional wine bar brought to life through expressive typography, handwritten details and warm photography — a hospitality concept made to feel like an evening among friends.",
+    cover: "/images/noch-ein-glas/table-overhead.webp",
+    hero: {
+      type: "image",
+      src: "/images/noch-ein-glas/table-overhead.webp",
+      alt: "Overhead view of small plates and drinks on a candlelit wine bar table",
+      aspectRatio: "1576 / 998",
+    },
+    categories: ["design", "coding"],
+    tags: ["Hospitality", "Brand Design", "Art Direction", "Next.js", "TypeScript"],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2026",
+      team: "Personal Concept",
+    },
+    blocks: [
+      {
+        type: "text",
+        title: "Just One More Glass",
+        body:
+          "A wine bar concept built around the warmth of a shared table. Paper tones, bold serif typography, handwritten notes and cinematic imagery create a relaxed, personal identity.",
+      },
+      {
+        type: "bullets",
+        title: "Design & Experience",
+        items: [
+          "Responsive editorial layouts for desktop, tablet and mobile",
+          "Food and drinks menu with ingredient descriptions and hand-drawn details",
+          "Interactive reservation demo with date validation",
+          "Keyboard-accessible dialogs and locally hosted typography",
+        ],
+      },
+      {
+        type: "text",
+        title: "Project Scope",
+        body:
+          "A fictional venue with sample menus, prices and opening hours. Reservations are simulated locally; no booking is sent or stored. Photography and illustrations were created with AI.",
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["Next.js", "React", "TypeScript", "CSS", "AI Imagery"],
+      },
+      {
+        type: "gallery",
+        title: "Full Website",
+        items: [
+          {
+            type: "image",
+            src: "/images/noch-ein-glas/full-page.png",
+            alt: "Full Noch ein Glas website: brand introduction, wine bar atmosphere, small plates and contact details",
+            span: "full",
+            aspectRatio: "2772 / 7342",
+            fit: "contain",
+            unoptimized: true,
+          },
+        ],
+      },
+    ],
+    size: "normal",
+  },
+  /*
+  {
+    slug: "lunara",
+    title: "Lunara",
+    short:
+      "An editorial skincare concept focused on premium product presentation and calm visual storytelling.",
+    cover: "/images/lunara/lunara_title.png",
+    hero: {
+      type: "image",
+      src: "/images/lunara/lunara_hero.png",
+      alt: "Lunara skincare hero",
+    },
+    categories: ["design", "coding"],
+    tags: [
+      "Brand Design",
+      "UI Design",
+      "React",
+      "TypeScript",
+      "Responsive Design",
+      "Editorial",
+    ],
+    meta: {
+      role: "UI Designer & Frontend Developer",
+      year: "2025",
+      duration: "1 week",
+      team: "Solo",
+    },
+    links: [
+      // Add the real links once they are ready.
+      // {
+      //   label: "Figma",
+      //   href: "https://...",
+      //   kind: "figma",
+      // },
+      // {
+      //   label: "GitHub Repository",
+      //   href: "https://...",
+      //   kind: "repo",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "Skincare, Told Like an Editorial",
+        body:
+          "Lunara explores how a skincare brand can feel informative, calm and premium without becoming overly clinical or decorative.",
+      },
+      {
+        type: "text",
+        title: "Concept",
+        body:
+          "A minimal editorial layout centered on typography, spacing and strong product storytelling.",
+      },
+      {
+        type: "metrics",
+        title: "Design Focus",
+        items: [
+          {
+            label: "Visual Tone",
+            value: "Premium, calm and editorial",
+          },
+          {
+            label: "Structure",
+            value: "Reusable component-based sections",
+          },
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech & Tools",
+        items: ["React", "TypeScript", "Tailwind CSS", "Figma"],
+      },
+      {
+        type: "gallery",
+        title: "Selected Work",
+        items: [
+          {
+            type: "image",
+            src: "/images/lunara/lunara_mobile1.png",
+            alt: "Lunara mobile experience",
+          },
+          {
+            type: "image",
+            src: "/images/lunara/lunara_packages.png",
+            alt: "Lunara product packaging",
+          },
+          {
+            type: "image",
+            src: "/images/lunara/lunara_single.png",
+            alt: "Lunara single product view",
+          },
+          {
+            type: "image",
+            src: "/images/lunara-overview.png",
+            alt: "Lunara website overview",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/lunara-divider.png",
+            alt: "Lunara editorial divider",
+          },
+          {
+            type: "image",
+            src: "/images/lunara-teaser.png",
+            alt: "Lunara campaign teaser",
+          },
+          {
+            type: "image",
+            src: "/images/lunara/lunara_magazine.png",
+            alt: "Lunara magazine-inspired layout",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/lunara/lunara_brandIdentity.png",
+            alt: "Lunara brand identity",
+          },
+        ],
+      },
+    ],
+    size: "tall",
+  },
+  */
+  {
+    slug: "netflix-rebuild",
+    title: "Netflix Rebuild",
+    short:
+      "A Netflix-inspired browsing experience with responsive discovery, trailers, search and a personal watchlist. This was my way of studying one of the most polished streaming experiences—and understanding the tiny interaction details behind it.",
+    cover: "/images/netflix.jpg",
+    hero: {
+      type: "image",
+      src: "/images/netflix/netflix-responsive-v2.png",
+      alt: "Netflix-inspired responsive interface",
+      fit: "contain",
+      unoptimized: true,
+    },
+    categories: ["coding"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Framer Motion",
+      "TMDB API",
+      "Responsive Design",
+    ],
+    meta: {
+      role: "Frontend Developer",
+      year: "2026",
+      duration: "2 weeks",
+      team: "Solo",
+    },
+    links: [
+      {
+        label: "GitHub Repository",
+        href: "https://github.com/leonajosephine/netflix-inspired",
+        kind: "repo",
+      },
+      // Add the live URL once the project is deployed.
+      // {
+      //   label: "Live Demo",
+      //   href: "https://...",
+      //   kind: "live",
+      // },
+    ],
+    blocks: [
+      {
+        type: "text",
+        title: "Rebuilding a Familiar Experience",
+        body:
+          "This project started as a frontend challenge: recreate the feeling of a familiar streaming platform while focusing on responsive behavior, interaction details and dynamic movie data.",
+      },
+      {
+        type: "text",
+        title: "Goal",
+        body:
+          "Build a Netflix-inspired browsing experience with modern transitions, responsive navigation and dynamic content from the TMDB API.",
+      },
+      {
+        type: "bullets",
+        title: "Highlights",
+        items: [
+          "Trailer modal powered by the TMDB API",
+          "Responsive search experience and results grid",
+          "Personal watchlist stored in localStorage",
+          "Keyboard-friendly interactions",
+          "Reusable movie rows and detail views",
+        ],
+      },
+      {
+        type: "stack",
+        title: "Tech Stack",
+        items: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Framer Motion",
+          "TMDB API",
+        ],
+      },
+      {
+        type: "gallery",
+        title: "Screens & Interactions",
+        items: [
+          {
+            type: "video",
+            src: "/media/netflix-video.mp4",
+            poster: "/images/netflix.jpg",
+            span: "full",
+          },
+          {
+            type: "image",
+            src: "/images/netflix/netflix-main-v2.png",
+            alt: "Responsive website mockup",
+            span: "full",
+            aspectRatio: "3 / 2",
+            fit: "contain",
+            unoptimized: true,
+          },
+          {
+            type: "image",
+            src: "/images/netflix_overview.png",
+            alt: "Homepage",
+          },
+          {
+            type: "image",
+            src: "/images/netflix_movierow_trends.png",
+            alt: "Trending movie row",
+          },
+          {
+            type: "image",
+            src: "/images/netflix_moviemodal.png",
+            alt: "Movie detail modal",
+            span: "full",
+          },
+        ],
+      },
+    ],
+    size: "tall",
   },
 
   // ---------------------------------------------------------------------------
