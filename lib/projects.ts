@@ -1455,6 +1455,8 @@ export const projects: Project[] = [
     ],
     size: "normal",
   },
+  // Temporarily hidden until replacement content is ready.
+  /*
   {
     slug: "apple-vision-pro",
     title: "Apple Vision Pro Interior App",
@@ -1547,6 +1549,7 @@ export const projects: Project[] = [
     ],
     size: "wide",
   },
+  */
 
   {
     slug: "nelia-skincare",
